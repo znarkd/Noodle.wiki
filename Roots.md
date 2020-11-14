@@ -1,1 +1,1 @@
-The Roots library is a collection of functions used for data handling.
+The Roots library is a collection of data handling functions.
