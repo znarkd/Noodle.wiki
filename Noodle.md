@@ -57,7 +57,7 @@ Method | Description                                                            
 | XMLReport | Create an XML file that represents the current screen's data view                                                                                                                                                                                                                                                                                                                                           |
 
 ### Data Source Overrides
-A custom data source may provide specific implementations of functions used internally within Noodle.  If one is working with generic JavaScript arrays, these methods probably won't need to be implemented.  They exist to make Noodle available for use with more complex objects.
+A custom data source may provide specific implementations of functions used internally within Noodle.  If one is working with normal JavaScript arrays, these methods probably won't need to be implemented.  They exist to make Noodle available for use with more complex objects.
 | Override | Description |
 |:-------- |:----------- |
 | Compare | Compare dataset rows |
