@@ -4,13 +4,17 @@ Noodle may be used with any array-like, iterable object.
 ### Example
 ```javascript
 var items = [
-   [1, "Tree", "Vegetable"],
-   [2, "Dog", "Animal"],
-   [3, "Diamond", "Mineral"],
-   [4, "Flower", "Vegetable"],
-   [5, "Cat", "Animal"]
+  ["1","Vegetable","Tree","1"],
+  ["2","Animal","Bird","1"],
+  ["3","Mineral","Diamond","1"],
+  ["4","Vegetable","Flower","1"],
+  ["5","Vegetable","Grass","1"],
+  ["6","Animal","Cat","1"],
+  ["7","Animal","Dog","1"],
+  ["8","Mineral","Ruby","1"],
+  ["9","Mineral","Quartz","1"]
 ];
-var db1 = new Noodle(items);
+var db1 = new Noodle(items, ["Seq","Category","Item","Count"]);
 ```
 ## Noodle Methods
 Method | Description                                                                                                                                                                                                                                                                                                                                                                                        |
@@ -52,3 +56,16 @@ Method | Description                                                            
 | WriteCsvFile | Create a CSV file from the current data view                                                                                                                                                                                                                                                                                                            |
 | XMLReport | Create an XML file that represents the current screen's data view                                                                                                                                                                                                                                                                                                                                           |
 
+### Data Source Overrides
+A custom data source may provide specific implementations of methods used internally within Noodle.
+| Override | Description |
+|:-------- |:----------- |
+| Compare | Compare dataset rows |
+| GetDataType | Returns a column's type |
+| GetEditScreens | Get edit screen data from the data source            |
+| length  | Return the length of the dataset       |
+| LineValue | Obtain a column value from the dataset |
+| PutLineValue | Save a value to the dataset            |
+| PruneValues | Create prune sets |
+| RemoveRows | Remove rows from the dataset |
+| stringify | Create a string representation of the dataset |
