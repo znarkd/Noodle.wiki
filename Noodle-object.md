@@ -67,5 +67,6 @@ A custom data source may provide specific implementations of functions used inte
 | LineValue | Obtain a column value from the dataset |
 | PutLineValue | Save a value to the dataset            |
 | PruneValues | Create prune sets |
+| push | Add a new row to the dataset
 | RemoveRows | Remove rows from the dataset |
 | stringify | Create a string representation of the dataset |
