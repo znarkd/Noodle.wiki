@@ -62,7 +62,7 @@ A custom data source may provide specific implementations of functions used inte
 |:-------- |:----------- |
 | Compare | Compare dataset rows |
 | GetDataType | Returns a column's type |
-| GetEditScreens | Get edit screen data from the data source            |
+| GetEditScreens | Get data view layouts from the data source            |
 | length  | Return the length of the dataset       |
 | LineValue | Obtain a column value from the dataset |
 | PutLineValue | Save a value to the dataset            |
