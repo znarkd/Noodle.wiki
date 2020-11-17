@@ -1,4 +1,4 @@
-[Noodle](https://github.com/znarkd/Noodle/wiki/Noodle-object)
+[Noodle](https://github.com/znarkd/Noodle/wiki/Noodle)
 
 [Roots library](https://github.com/znarkd/Noodle/wiki/Roots)
 
