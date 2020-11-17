@@ -57,7 +57,7 @@ Method | Description                                                            
 | XMLReport | Create an XML file that represents the current screen's data view                                                                                                                                                                                                                                                                                                                                           |
 
 ### Data Source Overrides
-A custom data source may provide specific implementations of functions used internally within Noodle.
+A custom data source may provide specific method implementations of functions used internally within Noodle.
 | Override | Description |
 |:-------- |:----------- |
 | Compare | Compare dataset rows |
