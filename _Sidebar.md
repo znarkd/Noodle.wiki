@@ -2,7 +2,7 @@
 
 [Noodle object](https://github.com/znarkd/Noodle/wiki/Noodle-object)
 
-[Roots library](https://github.com/znarkd/Noodle/wiki/Roots)
+[Roots library](https://github.com/znarkd/Noodle/wiki/Roots-library)
 
 [List Processing Structures](https://github.com/znarkd/Noodle/wiki/List-Processing-Structures)
 
