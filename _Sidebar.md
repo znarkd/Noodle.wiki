@@ -1,6 +1,6 @@
-[Home](https://github.com/znarkd/Noodle/wiki)
+[Home](https://github.com/znarkd/Noodle/wiki/Noodle)
 
-[Noodle object](https://github.com/znarkd/Noodle/wiki/Noodle)
+[Noodle object](https://github.com/znarkd/Noodle/wiki/Noodle-object)
 
 [Roots library](https://github.com/znarkd/Noodle/wiki/Roots)
 
