@@ -1,4 +1,4 @@
-[Home](https://github.com/znarkd/Noodle/wiki/Noodle)
+[Home](https://github.com/znarkd/Noodle/wiki/Home)
 
 [Noodle object](https://github.com/znarkd/Noodle/wiki/Noodle-object)
 
