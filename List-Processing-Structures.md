@@ -120,7 +120,8 @@ With our lists stored in bit vectors, we can easily perform set manipulations.  
 
 A union of two bit vectors can be performed with a call to Roots function [lgor](https://github.com/znarkd/Noodle/wiki/Roots-lgor()-Function).
 An intersection is performed with [lgand](https://github.com/znarkd/Noodle/wiki/Roots-lgand()-Function).
-Roots function [lgexcl](https://github.com/znarkd/Noodle/wiki/Roots-lgexcl()-Function) is used to determine the difference between two bit vectors. 
+Roots function [lgexcl](https://github.com/znarkd/Noodle/wiki/Roots-lgexcl()-Function) is used to remove the members (on-bits)
+of one bit vector from another. 
 
 > *Input bitVectors*
 >|     |   |   |   |   |   |   |   |   |
