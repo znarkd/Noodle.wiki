@@ -3,7 +3,8 @@ The function appends bfirst,nextLine to afirst,nextLine.  The output states of t
 ```
 bFirst[0] = 0
 
-Output afirst[0] = input afirst[0], unless input afirst[0] = 0.  In the latter case, output afirst[0] = input bfirst[0].
+Output afirst[0] = input afirst[0], unless input afirst[0] = 0.  
+In the latter case, output afirst[0] = input bfirst[0].
 
 On output, the input's 'last' of afirst,nextLine points to input's bfirst.
 ```
