@@ -12,10 +12,10 @@ The Roots library is a collection of data handling functions that facilitate con
 | [idxmap()](https://github.com/znarkd/Noodle/wiki/Roots-idxmap()-Function) | Set map entries to 1 for non-zero block field line values |
 | [laybit()](https://github.com/znarkd/Noodle/wiki/Roots-laybit()-Function) | Generate field definitions by scanning a bit string |
 | [lgand()](https://github.com/znarkd/Noodle/wiki/Roots-lgand()-Function) | Create a set intersection |
+| [lgexcl()](https://github.com/znarkd/Noodle/wiki/Roots-lgexcl()-Function) | Remove the members of one set from another |
 | [lgmap()](https://github.com/znarkd/Noodle/wiki/Roots-lgmap()-Function) | Transform block field based on an array of rank values |
 | [lgmove()](https://github.com/znarkd/Noodle/wiki/Roots-lgmove()-Function) | Move bytes within a block |
 | [lgor()](https://github.com/znarkd/Noodle/wiki/Roots-lgor()-Function) | Create a set union |
-| [lgexcl()](https://github.com/znarkd/Noodle/wiki/Roots-lgexcl()-Function) | Remove the members of one set from another |
 | [list1()](https://github.com/znarkd/Noodle/wiki/Roots-list1()-Function) | Convert a sort order array into a list |
 | [mrsort()](https://github.com/znarkd/Noodle/wiki/Roots-mrsort()-Function) | Sort a dataset |
 | [pacbin()](https://github.com/znarkd/Noodle/wiki/Roots-pacbin()-Function) | Pack an integer number into a block field |
