@@ -15,7 +15,7 @@ The Roots library is a collection of data handling functions that facilitate con
 | [lgmap()](https://github.com/znarkd/Noodle/wiki/Roots-lgmap()-Function) | Transform block field based on an array of rank values |
 | [lgmove()](https://github.com/znarkd/Noodle/wiki/Roots-lgmove()-Function) | Move bytes within a block |
 | [lgor()](https://github.com/znarkd/Noodle/wiki/Roots-lgor()-Function) | Create a set union |
-| [lgexcl()](https://github.com/znarkd/Noodle/wiki/Roots-lgexcl()-Function) | Remove the members (on-bits) of one set from another |
+| [lgexcl()](https://github.com/znarkd/Noodle/wiki/Roots-lgexcl()-Function) | Remove the members of one set from another |
 | [list1()](https://github.com/znarkd/Noodle/wiki/Roots-list1()-Function) | Convert a sort order array into a list |
 | [mrsort()](https://github.com/znarkd/Noodle/wiki/Roots-mrsort()-Function) | Sort a dataset |
 | [pacbin()](https://github.com/znarkd/Noodle/wiki/Roots-pacbin()-Function) | Pack an integer number into a block field |
