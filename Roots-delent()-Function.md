@@ -1,8 +1,6 @@
-All FIRST,LNEXTL lines are removed from block.
+All first, nextLine lines are removed from block.  The delent function also updates the value of nline.
 
-DELENT also updates the value of NLINE.
-
-Input   FIRST,LNEXTL  reflects  physical  block  line  sequence;  i.e. FIRST,LNEXT  was  generated via SEQLST.  Vacancies result at the bottom of block.
+Input first, nextLine reflects physical block line sequence; i.e. first, nextLine was generated via [seqlst](https://github.com/znarkd/Noodle/wiki/Roots-seqlst%28%29-Function).  Vacancies result at the bottom of block.
 
 ## Syntax
 ```javascript
