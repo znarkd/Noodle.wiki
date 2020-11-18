@@ -17,5 +17,5 @@ Roots.conlst(afirst, bfirst, nextLine)
 | :-------- | :---------- |
 | afirst | An array pointing to the start of the first list                                                                                                                                                                                                                    |
 | bfirst| An array pointing to the start of the second list                                                                                                                                                                                                                                                                      |
-| nextLine | _Array_ - Contains index pointers to next dataset elements                                                                                                                                                                                                                                                                      |
+| nextLine | An array containing index pointers to next dataset elements                                                                                                                                                                                                                                                                      |
 
