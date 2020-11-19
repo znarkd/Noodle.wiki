@@ -1,4 +1,4 @@
-Unpacks and returns the binary integer stored within block at field
+>Unpacks and returns the binary integer stored within block at field
 
 ## Syntax
 ```javascript
