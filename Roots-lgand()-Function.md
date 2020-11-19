@@ -1,4 +1,4 @@
->The intersection of seta with setb replaces setb
+>The intersection of seta with setb replaces setb.
 >
 >Returns true if the output set is non-empty, otherwise false.
 
