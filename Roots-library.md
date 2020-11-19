@@ -1,4 +1,4 @@
-The Roots library is a collection of data handling functions that facilitate construction of an in-memory database.
+>The Roots library is a collection of data handling functions that facilitate construction of an in-memory database.
 
 | Function | Description |
 | :------- | :---------- |
