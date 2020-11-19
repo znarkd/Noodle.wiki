@@ -1,4 +1,4 @@
-Group sorted list items.  Returns the number of groups.  The group and nextLine arrays will identify the groupings.  
+>Group sorted list items.  Returns the number of groups.  The group and nextLine arrays will identify the groupings.  
 
 ## Syntax
 ```javascript
