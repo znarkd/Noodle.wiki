@@ -1,5 +1,5 @@
 # Noodle
-> Construct dynamic data views for tabular data
+> Construct dynamic data views of tabular data
 
 ## Install
 Clone or download the Noodle repository to create a local copy on your computer.
