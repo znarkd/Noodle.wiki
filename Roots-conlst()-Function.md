@@ -1,4 +1,4 @@
->The conlst() func > tion concatenates two sub lists.  afirst/nextLine is the first sub list; bfirst/nextLine is the second sub list.  The function appends bfirst/nextLine to afirst/nextLine.  The output states of the two lists are as follows:
+>The conlst() function concatenates two sub lists.  afirst/nextLine is the first sub list; bfirst/nextLine is the second sub list.  The function appends bfirst/nextLine to afirst/nextLine.  The output states of the two lists are as follows:
 >
 >bFirst[0] = 0
 >
