@@ -12,7 +12,7 @@ Roots.grpcum(block, cpl, numfld, groups, nextLine, nGroup, sums)
 ## Parameter Values
 | Parameter | Description |
 | :-------- | :---------- |
-| block | A memory block |
+| block | Uint8Array memory block |
 | cpl | The width of a memory block line |
 | numfid | Field definition that specifies the location of the number within a block line |
 | groups | An array pointing to the start of each group |
