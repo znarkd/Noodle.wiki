@@ -10,7 +10,7 @@ The elements of the first array contain starting row numbers.
 In the second array, each element represents the next row in a set of rows.
 A zero value signifies the end of a row set.
 
-For example, in the list represented below, the first row is 3.  We move to the 3rd element of the Next array to find that the next row is 1.  We move to the 1st element of Next to find that the next row is 4, followed by 2, which is the last row in our set order.
+For example, in the list represented below, the first row is 3.  We move to the 3rd element of the nextLine array to find that the next row is 1.  We move to the 1st element of nextLine to find that the next row is 4, followed by 2, which is the last row in our set order.
 
 >| *element* |first|nextLine| 
 >|:-:|:-:|:-:|
@@ -78,7 +78,7 @@ After a call to seqlst, all the rows of our sample dataset are part of the match
 >| *9* |Mineral|Quartz| | |0|
 
 Now suppose we want to *prune* for rows with a category value of "Animal."
-Prune is an ARMR idiom that means to select or filter data.
+Prune is an Roots idiom that means to select or filter data.
 It's easy if you think in terms of gardening.  One prunes to either collect a bouquet of flowers, or to discard weeds.
 
 We might call Roots function [txtprn](https://github.com/znarkd/Noodle/wiki/Roots-txtprn()-Function) to select all the "Animal" rows.
