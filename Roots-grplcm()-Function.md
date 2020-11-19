@@ -1,7 +1,9 @@
 >Sum the floating point number values of block[numfld].
+>
 >The sums are distributed by the block-line groups of groups/nextLine.
 >
 >For group g:  block lines of groups[g]/nextLine are processed.
+>
 >The sum of block[numfld] is computed and stored in sums[g].
 
 ## Syntax
