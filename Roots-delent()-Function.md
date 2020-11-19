@@ -6,10 +6,10 @@ Roots.delent(block, cpl, nline, first, nextLine)
 ```
 
 ## Parameter Values
-| Parameter | Description                                                                                                                                                                                                                                                                                                                                                                                        |
+| Parameter | Description |
 | :-------- | :---------- |
-| block | An array pointing to the start of the first list                                                                                                                                                                                                                    |
-| cpl | Block's width in number of bytes                                                                                                                                                                                                                                                                      |
-| nline | The number of block lines                                                                                                                                                                                                                                                                      |
-| first | An array pointing to the start of the list                                                                                                                                                                                                                                                                      |
-| nextLine | An array containing index pointers to next dataset elements                                                                                                                                                                                                                                                                      |
+| block | An array pointing to the start of the first list |
+| cpl | Block's width in number of bytes |
+| nline | The number of block lines |
+| first | An array pointing to the start of the list |
+| nextLine | An array containing index pointers to next dataset elements |
