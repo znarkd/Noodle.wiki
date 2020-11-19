@@ -46,17 +46,17 @@ A list structure may represent one or more mutually exclusive row sets.
 Roots function [colect](https://github.com/znarkd/Noodle/wiki/Roots-colect()-Function) is used to perform the grouping.
 Starting with our original list, we've now grouped the rows by Category.
 
->| *element* |Category|Item| |first|nextLine|
->|:-:|---|---|---|:-:|:-:|
->| *1* |Vegetable|Tree| |2|0|
->| *2* |Animal|Bird| |3|6|
->| *3* |Mineral|Diamond| |4|9|
->| *4* |Vegetable|Flower| | |5|
->| *5* |Vegetable|Grass| | |1|
->| *6* |Animal|Cat| | |7|
->| *7* |Animal|Dog| | |0|
->| *8* |Mineral|Ruby| | |0|
->| *9* |Mineral|Quartz| | |8|
+>| *element* |Category|Item| |first|nextLine|group|
+>|:-:|---|---|---|:-:|:-:|:-:|
+>| *1* |Vegetable|Tree| |2|0|2|
+>| *2* |Animal|Bird| | |6|3|
+>| *3* |Mineral|Diamond| | |9|4|
+>| *4* |Vegetable|Flower| | |5| |
+>| *5* |Vegetable|Grass| | |1| |
+>| *6* |Animal|Cat| | |7| |
+>| *7* |Animal|Dog| | |0| |
+>| *8* |Mineral|Ruby| | |0| |
+>| *9* |Mineral|Quartz| | |8| |
 
 ### Selecting
 Another common use of lists is for tracking row selection.
