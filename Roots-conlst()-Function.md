@@ -12,9 +12,9 @@ Roots.conlst(afirst, bfirst, nextLine)
 ```
 
 ## Parameter Values
-| Parameter | Description                                                                                                                                                                                                                                                                                                                                                                                        |
+| Parameter | Description |
 | :-------- | :---------- |
-| afirst | An array pointing to the start of the first list                                                                                                                                                                                                                    |
-| bfirst| An array pointing to the start of the second list                                                                                                                                                                                                                                                                      |
-| nextLine | An array containing index pointers to next dataset elements                                                                                                                                                                                                                                                                      |
+| afirst | An array pointing to the start of the first list |
+| bfirst| An array pointing to the start of the second list |
+| nextLine | An array containing index pointers to next dataset elements |
 
