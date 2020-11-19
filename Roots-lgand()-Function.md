@@ -11,5 +11,5 @@ Roots.lgand(seta, cpl, setb)
 | Parameter | Description |
 | :-------- | :---------- |
 | seta | Uint8Array bit string |
-| cpl | The width of the bit string in strings |
+| cpl | The width of the bit strings in bytes |
 | setb | Uint8Array bit string |
