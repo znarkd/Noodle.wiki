@@ -8,7 +8,7 @@ Roots.delent(block, cpl, nline, first, nextLine)
 ## Parameter Values
 | Parameter | Description |
 | :-------- | :---------- |
-| block | An array pointing to the start of the first list |
+| block | Uint8Array memory block |
 | cpl | Block's width in number of bytes |
 | nline | The number of block lines |
 | first | An array pointing to the start of the list |
