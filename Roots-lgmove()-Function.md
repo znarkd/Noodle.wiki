@@ -11,7 +11,7 @@ Roots.lgmove(block, cpl, nline, sfld, dfld, pad)
 | Parameter | Description |
 | :-------- | :---------- |
 | block | Uint8Array memory block |
-| cpl | Block's width in number of bytes |
+| cpl | Block's line width in number of bytes |
 | nline | The number of block lines |
 | sfld | Source field definition array. The first element specifies the starting byte location. The second element specifies the length in bytes. |
 | dfld | Destination field definition array. The first element specifies the starting byte location. The second element specifies the length in bytes. |
