@@ -17,7 +17,7 @@ Roots.grpcum(block, cpl, numfld, groups, nextLine, nGroup, sums)
 | block | Uint8Array memory block |
 | cpl | The width of a memory block line |
 | numfid | Field definition that specifies the location of the number within a block line |
-| groups | An array pointing to the start of each group |
+| groups | The starting line of each group (type Array) |
 | nextLine | An array containing index pointers to next dataset elements |
 | nGroup | The number of groups |
 | sums | Storage array for the calculated sums |
