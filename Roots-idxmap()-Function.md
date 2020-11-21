@@ -15,5 +15,5 @@ Roots.idxmap(block, cpl, field, first, nextLine, map)
 | cpl | The width of a memory block line |
 | field | The field location of a number to test |
 | first | Starting block line number |
-| nextLine | Array of next block line numbers |
+| nextLine | Subsequent block line numbers |
 | map | Storage array for map values |
