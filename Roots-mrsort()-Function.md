@@ -1,6 +1,6 @@
 >Sort list items.  group and nextLine keep the new sort sequence.
 >
->rank may also keep the sort sequence.  rank(i)=n; where n is the ith member of the sorted list.
+>Rank may also keep the sort sequence.  rank(i)=n; where n is the ith member of the sorted list.
 
 ## Syntax
 ```javascript
