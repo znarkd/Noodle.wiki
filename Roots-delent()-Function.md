@@ -11,5 +11,5 @@ Roots.delent(block, cpl, nline, first, nextLine)
 | block | Uint8Array memory block |
 | cpl | The width of a memory block line |
 | nline | The number of block lines |
-| first | An array pointing to the start of the removal list |
-| nextLine | An array containing index pointers to next dataset elements |
+| first | Start of the removal list (array)|
+| nextLine | Subsequent lines array |
