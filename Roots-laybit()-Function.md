@@ -12,4 +12,4 @@ Roots.laybit(bitString, bpl, fields)
 | :-------- | :---------- |
 | bitString | Uint8Array bit string |
 | bpl | The width of the bit string in bits |
-| fields | output array of field definitions |
+| fields | Output array of field definitions |
