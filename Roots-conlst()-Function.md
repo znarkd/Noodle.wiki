@@ -14,7 +14,7 @@ Roots.conlst(afirst, bfirst, nextLine)
 ## Parameter Values
 | Parameter | Description |
 | :-------- | :---------- |
-| afirst | Start of the first list (type Array) |
-| bfirst| Start of the second list (type Array) |
+| afirst | Starting line number of the first list (type Array) |
+| bfirst| Starting line number of the second list (type Array) |
 | nextLine | Subsequent line numbers array |
 
