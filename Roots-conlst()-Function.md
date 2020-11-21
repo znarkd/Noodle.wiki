@@ -16,5 +16,5 @@ Roots.conlst(afirst, bfirst, nextLine)
 | :-------- | :---------- |
 | afirst | Start of the first list (type Array) |
 | bfirst| Start of the second list (type Array) |
-| nextLine | Subsequent lines array |
+| nextLine | Subsequent line numbers array |
 
