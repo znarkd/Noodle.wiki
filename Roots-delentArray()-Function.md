@@ -9,6 +9,6 @@ Roots.delentArray(arr, first, nextLine)
 | Parameter | Description |
 | :-------- | :---------- |
 | arr | The array to work with |
-| first | Start of the removal list (type Array)|
+| first | Starting line number of the removal list (type Array)|
 | nextLine | Subsequent line numbers array |
 
