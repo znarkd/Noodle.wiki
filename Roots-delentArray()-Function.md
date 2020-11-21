@@ -10,5 +10,5 @@ Roots.delentArray(arr, first, nextLine)
 | :-------- | :---------- |
 | arr | The array to work with |
 | first | Start of the removal list (type Array)|
-| nextLine | Subsequent lines array |
+| nextLine | Subsequent line numbers array |
 
