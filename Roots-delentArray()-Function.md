@@ -9,6 +9,6 @@ Roots.delentArray(arr, first, nextLine)
 | Parameter | Description |
 | :-------- | :---------- |
 | arr | The array to work with |
-| first | An array pointing to the start of the removal list |
-| nextLine | An array containing index pointers to next dataset elements |
+| first | Start of the removal list (type Array)|
+| nextLine | Subsequent lines array |
 
