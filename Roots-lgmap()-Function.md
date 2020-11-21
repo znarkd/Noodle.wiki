@@ -12,6 +12,6 @@ Roots.lgmap(block, cpl, nline, field, rank)
 | cpl | The width of a memory block line |
 | nline | The number of block lines |
 | field | A field definition array. The first element specifies the starting byte location. The second element specifies the length in bytes. |
-| rank | New index values for block[field] |
+| rank | New index values for block(field) |
 
 
