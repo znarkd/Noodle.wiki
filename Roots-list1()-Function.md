@@ -9,5 +9,5 @@ Roots.list1(sorti, nline, nextLine)
 | Parameter | Description                                                                                                                                                                                                                                                                                                                                                                                       
 | :-------- | :---------- |
 | sorti | The sort order array | 
-| nline | Number of lines in the list 
-| nextLine | An array of index pointers to the next dataset elements 
+| nline | Number of lines in the list |
+| nextLine | Subsequent line numbers array |
