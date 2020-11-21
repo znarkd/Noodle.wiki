@@ -18,6 +18,6 @@ Roots.grpcum(block, cpl, numfld, groups, nextLine, nGroup, sums)
 | cpl | The width of a memory block line |
 | numfid | Field definition that specifies the location of the number within a block line |
 | groups | The starting line of each group (type Array) |
-| nextLine | An array containing index pointers to next dataset elements |
+| nextLine | Subsequent lines array |
 | nGroup | The number of groups |
 | sums | Storage array for the calculated sums |
