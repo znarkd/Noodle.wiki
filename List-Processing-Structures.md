@@ -112,7 +112,7 @@ Here, we've started with a clear bit vector, and used setbit to store our match 
 ### Deriving lists from a bit vector
 Likewise, we can derive lists from bit vectors.  We start by priming a list with Roots function seqlst.
 Then a call to Roots function [setprn](https://github.com/znarkd/Noodle/wiki/Roots-setprn()-Function) is used to split our input list.
-Members whose bitVector[row-1] is "1" are moved to an output match list.
+Members whose bitVector[row] is "1" are moved to an output match list.
 Non-matching members, the set complement, remain in the input list.
 
 ### Set Manipulations
