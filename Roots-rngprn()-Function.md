@@ -13,7 +13,7 @@ Roots.rngprn(block, cpl, field, range, first, nextLine, match)
 | block | Uint8Array memory block |
 | cpl | The width of a memory block line |
 | field | Field definition array. The first element specifies the starting byte location. The second element specifies the length in bytes. |
-| range | The range of numbers to look for (type Array) |
+| range | The range pair of numbers to look for (type Array) |
 | first | Starting line number (type Array) |
 | nextLine | Subsequent line numbers array |
 | match | Output as starting line number for matching entries (type Array) |
