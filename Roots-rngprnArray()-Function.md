@@ -14,4 +14,4 @@ Roots.rngprnArray(arr, range, first, nextLine, match)
 | range | The range of numbers to look for (type Array) |
 | first | Starting line number (type Array) |
 | nextLine | Subsequent line numbers array |
-| match | Starting line number for matching entries (type Array) |
+| match | Output as starting line number for matching entries (type Array) |
