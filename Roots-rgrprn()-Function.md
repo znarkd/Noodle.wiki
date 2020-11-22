@@ -14,6 +14,6 @@ Roots.rgrprn(block, cpl, field, range, first, nextLine, match)
 | cpl | The width of a memory block line |
 | field | Field definition array. The first element specifies the starting byte location. The second element specifies the length in bytes. |
 | range | The range of numbers to look for (type Array) |
-| first | Starting line number for non-matches (type Array) |
+| first | Starting line number (type Array) |
 | nextLine | Subsequent line numbers array |
 | match | Starting line number for matching entries (type Array) |
