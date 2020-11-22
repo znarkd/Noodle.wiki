@@ -11,7 +11,7 @@ Roots.rngprnArray(arr, range, first, nextLine, match)
 | Parameter | Description |
 | :-------- | :---------- |
 | arr | The array to search |
-| range | The range of numbers to look for (type Array) |
+| range | The range pair of numbers to look for (type Array) |
 | first | Starting line number (type Array) |
 | nextLine | Subsequent line numbers array |
 | match | Output as starting line number for matching entries (type Array) |
