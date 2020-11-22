@@ -8,6 +8,6 @@ Roots.seqlst(first, nline, nextLine)
 ## Parameter Values
 | Parameter | Description 
 | :-------- | :---------- |
-| first | Starting line number (type Array) |
+| first | Set by seqlst - Starting line number (type Array) |
 | nline | Number of lines in the list |
-| nextLine | Subsequent line numbers array |
+| nextLine | Set by seqlst - Subsequent line numbers array |
