@@ -78,7 +78,7 @@ After a call to seqlst, all the rows of our sample dataset are part of the match
 >| *9* |Mineral|Quartz| | |0|
 
 Now suppose we want to *prune* for rows with a category value of "Animal."
-Prune is an Roots idiom that means to select or filter data.
+Prune is a Roots idiom that means to select or filter data.
 It's easy if you think in terms of gardening.  One prunes to either collect a bouquet of flowers, or to discard weeds.
 
 We might call Roots function [txtprn](https://github.com/znarkd/Noodle/wiki/Roots-txtprn()-Function) to select all the "Animal" rows.
