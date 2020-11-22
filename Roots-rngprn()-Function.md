@@ -4,7 +4,7 @@
 
 ## Syntax
 ```javascript
-Roots.rgrprn(block, cpl, field, range, first, nextLine, match)
+Roots.rngprn(block, cpl, field, range, first, nextLine, match)
 ```
 
 ## Parameter Values
