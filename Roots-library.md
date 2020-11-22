@@ -23,8 +23,8 @@
 | [paclstArray()](https://github.com/znarkd/Noodle/wiki/Roots-paclstArray()-Function) | Save a number into each array element identified by a list |
 | [pacrel()](https://github.com/znarkd/Noodle/wiki/Roots-pacrel()-Function) | Pack a floating point number into a block field |
 | [pcrlst()](https://github.com/znarkd/Noodle/wiki/Roots-pcrlst()-Function) | Pack a floating point number into each line of a block list |
-| [rgrprn()](https://github.com/znarkd/Noodle/wiki/Roots-rgrprn()-Function) | Range prune for floating point numbers |
-| [rngprn()](https://github.com/znarkd/Noodle/wiki/Roots-rngprn()-Function) | Range prune for integers |
+| [rgrprn()](https://github.com/znarkd/Noodle/wiki/Roots-rgrprn()-Function) | Floating point number range prune performed on a block |
+| [rngprn()](https://github.com/znarkd/Noodle/wiki/Roots-rngprn()-Function) | Integer range prune performed on a block |
 | [rngprnArray()](https://github.com/znarkd/Noodle/wiki/Roots-rngprnArray()-Function) | Integer range prune performed on an array |
 | [runpac()](https://github.com/znarkd/Noodle/wiki/Roots-runpac()-Function) | Unpack a floating point number from a block field |
 | [scanpr()](https://github.com/znarkd/Noodle/wiki/Roots-scanpr()-Function) | Scanning prune of a block |
