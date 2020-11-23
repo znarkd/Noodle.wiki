@@ -10,4 +10,4 @@ Roots.setbit(first, nextLine, bitString)
 | :-------- | :---------- |
 | first | Starting line number (type Array) |
 | nextLine | Subsequent line numbers array |
-| bitString |  
+| bitString | Uint8Array bit string |
