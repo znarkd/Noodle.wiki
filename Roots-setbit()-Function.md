@@ -1,4 +1,6 @@
 >Set bitString(line) to "1" for all lines found in first/nextLine.
+>
+>bitString is primed by the user prior to calling the function.
 
 ## Syntax
 ```javascript
