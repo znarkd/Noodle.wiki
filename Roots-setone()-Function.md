@@ -11,5 +11,5 @@ Roots.setone(bitString, fields, nf)
 | Parameter | Description |
 | :-------- | :---------- |
 | bitString | Uint8Array bit string |
-| fields | Field definition array |
+| fields | Array of field definitions |
 | nf | Number of fields |
