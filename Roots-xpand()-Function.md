@@ -8,5 +8,5 @@ Roots.xpand(arr, newCount)
 ## Parameter Values
 | Parameter | Description 
 | :-------- | :---------- |
-| arr | Input array |
+| arr | The array to extend |
 | newCount | The new array length |
