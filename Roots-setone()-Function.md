@@ -4,7 +4,7 @@
 
 ## Syntax
 ```javascript
-Roots.setone(bitString, fields, nf)
+Roots.setone(bitString, field)
 ```
 
 ## Parameter Values
