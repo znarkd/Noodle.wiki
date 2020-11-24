@@ -19,54 +19,54 @@ var db1 = new Noodle(items, ["Seq","Category","Item","Count"]);
 ## Noodle Methods
 | Method | Description |
 | :----- | :---------- |
-| ApplyPrune | Filter the dataset for specified prune sets |
-| BFI | Returns field index |
-| CopyLine | Copy a line within the columnar portion of a data view page |
-| CopyPage | Copy a data view page |
-| CreateNewLineOnPage | Append a new line in the columnar portion of a data view page |
-| CreateNewPage | Create a new data view page |
-| DeleteLine | Mark data view columnar lines for deletion |
-| DeletePage | Mark data view pages for deletion |
-| EnterColumnar | Add a field to the columnar portion of a data view |
-| EnterColumnarSum | Add a field sum to the columnar portion of a data view |
-| EnterHeader | Add a field to the header portion of a data view |
-| EnterHeaderSum | Add a field sum to the header portion of a data view |
-| FieldCount | Returns the number of fields (columns) in the dataset |
-| FieldName | Returns the name of a dataset field (column) |
-| GenerateView | Generate a data view |
-| GetBaseType | Returns the dataset type; i.e. Array, NoodleDatabase, Object, etc. |
-| GetDataType | Returns a dataset field's type |
-| GetEditScreens | Returns edit screen data from a data source |
-| GetValue | Get a value from the dataset |
-| InitializeView | Initialize a data view |
-| LineCount | Returns the number of lines on a data view page |
-| LineSetInvert | Filter for the reverse of the currently applied prune set |
-| Locate | Find matching lines in a set |
-| MoveLines | Move dataset lines (rows) |
-| Nline | Returns the number of lines (rows) in the dataset |
-| OpenLine | Create a new line within the columnar portion of data view page |
-| PageCount | Returns the number of pages in a data view |
-| PageLineSeq | Add sequence numbers to the columnar portion of a data view page |
-| PruneBracket | Create a prune set |
-| PutValue | Put a value into the dataset |
-| RecordCount | Returns the number of records (rows) represented by a Page, Line combination |
-| ResetPrune | Remove all prune sets.  Show all active rows. |
-| stringify | Create a JSON string representation of the dataset for data exchange or saving |
-| WhereIsField | Returns the location of a field within the current data view |
-| WriteCsvFile | Create a CSV file from the current data view |
-| XMLReport | Create an XML file that represents the current screen's data view |
+| [ApplyPrune()](https://github.com/znarkd/Noodle/wiki/Noodle-ApplyPrune()-Method) | Filter the dataset for specified prune sets |
+| [BFI()](https://github.com/znarkd/Noodle/wiki/Noodle-BFI()-Method) | Returns field index |
+| [CopyLine()](https://github.com/znarkd/Noodle/wiki/Noodle-CopyLine()-Method) | Copy a line within the columnar portion of a data view page |
+| [CopyPage()](https://github.com/znarkd/Noodle/wiki/Noodle-CopyPage()-Method) | Copy a data view page |
+| [CreateNewLineOnPage()](https://github.com/znarkd/Noodle/wiki/Noodle-CreateNewLineOnPage()-Method) | Append a new line in the columnar portion of a data view page |
+| [CreateNewPage()](https://github.com/znarkd/Noodle/wiki/Noodle-CreateNewPage()-Method) | Create a new data view page |
+| [DeleteLine()](https://github.com/znarkd/Noodle/wiki/Noodle-DeleteLine()-Method) | Mark data view columnar lines for deletion |
+| [DeletePage()](https://github.com/znarkd/Noodle/wiki/Noodle-DeletePage()-Method) | Mark data view pages for deletion |
+| [EnterColumnar()](https://github.com/znarkd/Noodle/wiki/Noodle-EnterColumnar()-Method) | Add a field to the columnar portion of a data view |
+| [EnterColumnarSum()](https://github.com/znarkd/Noodle/wiki/Noodle-EnterColumnarSum()-Method) | Add a field sum to the columnar portion of a data view |
+| [EnterHeader()](https://github.com/znarkd/Noodle/wiki/Noodle-EnterHeader()-Method) | Add a field to the header portion of a data view |
+| [EnterHeaderSum()](https://github.com/znarkd/Noodle/wiki/Noodle-EnterHeaderSum()-Method) | Add a field sum to the header portion of a data view |
+| [FieldCount()](https://github.com/znarkd/Noodle/wiki/Noodle-FieldCount()-Method) | Returns the number of fields (columns) in the dataset |
+| [FieldName()](https://github.com/znarkd/Noodle/wiki/Noodle-FieldName()-Method) | Returns the name of a dataset field (column) |
+| [GenerateView()](https://github.com/znarkd/Noodle/wiki/Noodle-GenerateView()-Method) | Generate a data view |
+| [GetBaseType()](https://github.com/znarkd/Noodle/wiki/Noodle-GetBaseType()-Method) | Returns the dataset type; i.e. Array, NoodleDatabase, Object, etc. |
+| [GetDataType()](https://github.com/znarkd/Noodle/wiki/Noodle-GetDataType()-Method) | Returns a dataset field's type |
+| [GetEditScreens()](https://github.com/znarkd/Noodle/wiki/Noodle-GetEditScreens()-Method) | Returns edit screen data from a data source |
+| [GetValue()](https://github.com/znarkd/Noodle/wiki/Noodle-GetValue()-Method) | Get a value from the dataset |
+| [InitializeView()](https://github.com/znarkd/Noodle/wiki/Noodle-InitializeView()-Method) | Initialize a data view |
+| [LineCount()](https://github.com/znarkd/Noodle/wiki/Noodle-LineCount()-Method) | Returns the number of lines on a data view page |
+| [LineSetInvert()](https://github.com/znarkd/Noodle/wiki/Noodle-LineSetInvert()-Method) | Filter for the reverse of the currently applied prune set |
+| [Locate()](https://github.com/znarkd/Noodle/wiki/Noodle-Locate()-Method) | Find matching lines in a set |
+| [MoveLines()](https://github.com/znarkd/Noodle/wiki/Noodle-MoveLines()-Method) | Move dataset lines (rows) |
+| [Nline()](https://github.com/znarkd/Noodle/wiki/Noodle-Nline()-Method) | Returns the number of lines (rows) in the dataset |
+| [OpenLine()](https://github.com/znarkd/Noodle/wiki/Noodle-OpenLine()-Method) | Create a new line within the columnar portion of data view page |
+| [PageCount()](https://github.com/znarkd/Noodle/wiki/Noodle-PageCount()-Method) | Returns the number of pages in a data view |
+| [PageLineSeq()](https://github.com/znarkd/Noodle/wiki/Noodle-PageLineSeq()-Method) | Add sequence numbers to the columnar portion of a data view page |
+| [PruneBracket()](https://github.com/znarkd/Noodle/wiki/Noodle-PruneBracket()-Method) | Create a prune set |
+| [PutValue()](https://github.com/znarkd/Noodle/wiki/Noodle-PutValue()-Method) | Put a value into the dataset |
+| [RecordCount()](https://github.com/znarkd/Noodle/wiki/Noodle-RecordCount()-Method) | Returns the number of records (rows) represented by a Page, Line combination |
+| [ResetPrune()](https://github.com/znarkd/Noodle/wiki/Noodle-ResetPrune()-Method) | Remove all prune sets.  Show all active rows. |
+| [stringify()](https://github.com/znarkd/Noodle/wiki/Noodle-stringify()-Method) | Create a JSON string representation of the dataset for data exchange or saving |
+| [WhereIsField()](https://github.com/znarkd/Noodle/wiki/Noodle-WhereIsField()-Method) | Returns the location of a field within the current data view |
+| [WriteCsvFile()](https://github.com/znarkd/Noodle/wiki/Noodle-WriteCsvFile()-Method) | Create a CSV file from the current data view |
+| [XMLReport()](https://github.com/znarkd/Noodle/wiki/Noodle-XMLReport()-Method) | Create an XML file that represents the current screen's data view |
 
 ### Data Source Overrides
 A custom data source may provide specific implementations of functions used internally within Noodle.  If one is working with normal JavaScript arrays, these methods probably won't need to be implemented.  They exist to make Noodle available for use with more complex objects.
 | Override | Description |
 |:-------- |:----------- |
-| Compare | Compare dataset rows |
-| GetDataType | Returns a column's type |
-| GetEditScreens | Get data view layouts from the data source |
-| length  | Return the length of the dataset |
-| LineValue | Obtain a column value from the dataset |
-| PutLineValue | Save a value to the dataset |
-| PruneValues | Create prune sets |
-| push | Add a new row to the dataset |
-| RemoveRows | Remove rows from the dataset |
-| stringify | Create a string representation of the dataset |
+| [Compare()](https://github.com/znarkd/Noodle/wiki/Noodle-Compare()-Override) | Compare dataset rows |
+| [GetDataType()](https://github.com/znarkd/Noodle/wiki/Noodle-GetDataType()-Override) | Returns a column's type |
+| [GetEditScreens()](https://github.com/znarkd/Noodle/wiki/Noodle-GetEditScreens()-Override) | Get data view layouts from the data source |
+| [length()](https://github.com/znarkd/Noodle/wiki/Noodle-length()-Override)  | Return the length of the dataset |
+| [LineValue()](https://github.com/znarkd/Noodle/wiki/Noodle-LineValue()-Override) | Obtain a column value from the dataset |
+| [PutLineValue()](https://github.com/znarkd/Noodle/wiki/Noodle-PutLineValue()-Override) | Save a value to the dataset |
+| [PruneValues()](https://github.com/znarkd/Noodle/wiki/Noodle-PruneValues()-Override) | Create prune sets |
+| [push()](https://github.com/znarkd/Noodle/wiki/Noodle-push()-Override) | Add a new row to the dataset |
+| [RemoveRows()](https://github.com/znarkd/Noodle/wiki/Noodle-RemoveRows()-Override) | Remove rows from the dataset |
+| [stringify()](https://github.com/znarkd/Noodle/wiki/Noodle-stringify()-Override) | Create a string representation of the dataset |
