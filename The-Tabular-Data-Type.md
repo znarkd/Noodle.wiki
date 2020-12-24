@@ -31,7 +31,7 @@ Suppose that the Answer column is converted to tabular.  Our sample dataset woul
 >|4567|A|5|Tree|Vegetable|White|
 
 The Answer strings are stored in an "Answer" reference label array
->|_array index_|Answer value|
+>|_array index_|reference value|
 >|:-:|---|
 >|_1_|False|
 >|_2_|Maybe|
@@ -40,6 +40,7 @@ The Answer strings are stored in an "Answer" reference label array
 >|_5_|True|
 >|_6_|Yes|
 
+If store all our text columns as tabular, our dataset becomes a rectangular array of unique reference labels.
 
 
 
