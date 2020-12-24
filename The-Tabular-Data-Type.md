@@ -40,7 +40,7 @@ Suppose that the Answer column is converted to tabular.  Our sample dataset woul
 >|_5_|True|
 >|_6_|Yes|
 
-<br>If one stores all the text columns as tabular, the dataset becomes a rectangular array of numbers.
+<br>If one stores all the text columns as tabular, the dataset becomes a rectangular array of numbers.  The tabular data type allows one to reduce data redundancy while maintaining an denormalized dataset.
 
 >|Seq|Letter|Answer|Item|Category|Color|
 >|--:|--:|--:|--:|--:|--:|
