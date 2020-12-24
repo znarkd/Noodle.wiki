@@ -40,7 +40,7 @@ The Answer strings are stored in an "Answer" reference label array
 >|_5_|True|
 >|_6_|Yes|
 
-If one stores all the text columns as tabular, the dataset becomes a rectangular array of reference table index values.
+If one stores all the text columns as tabular, the dataset becomes a rectangular array of numbers.
 
 
 
