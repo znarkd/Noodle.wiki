@@ -1,4 +1,4 @@
->Construct a new data view composed of the fields that were specified with calls to EnterHeader and EnterColumnar.
+>Construct a new data view composed of fields that were specified with calls to EnterHeader and EnterColumnar.
 
 ## Syntax
 ```javascript
