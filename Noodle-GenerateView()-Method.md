@@ -29,3 +29,5 @@ db1.EnterHeader(2);
 db1.EnterColumnar(3);
 db1.GenerateView();
 ```
+#### Items by Category, Page 1 of 3
+![Sample data view](https://znarkd.github.io/Noodle/images/GenerateView.jpg)
