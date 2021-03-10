@@ -1,7 +1,7 @@
 >Get a value from the dataset.
 Pages, lines and columns (fields) are numbered, starting with 1.  Use a line number of 0 to obtain header field values.
 
->Implement a GetLineValue method in the data source to customize GetValue.
+>Implement a [LineValue](https://github.com/znarkd/Noodle/wiki/Noodle-LineValue()-Override) method in the data source to customize GetValue.
 
 ## Syntax
 ```javascript
