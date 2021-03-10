@@ -10,7 +10,7 @@ var db = new Noodle(dataset, labels)
 ## Parameter Values
 | Parameter | Description |
 | :-------- | :---------- |
-| dataset | the data to work with |
+| dataset | The tabular data to work with |
 | labels | Array of column labels (optional)|
 
 ### Example
