@@ -4,13 +4,13 @@
 
 ## Syntax
 ```javascript
-var db = new Noodle(dataset, labels)
+var db = new Noodle(data, labels)
 ```
 
 ## Parameter Values
 | Parameter | Description |
 | :-------- | :---------- |
-| dataset | The tabular data to work with |
+| data | The tabular data to work with |
 | labels | Array of column labels (optional)|
 
 ### Example
