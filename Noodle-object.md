@@ -1,6 +1,18 @@
 >Use Noodle to construct dynamic data views of tabular data. It provides set-based data retrieval and updates without SQL.
 >
 >Noodle may be used with any array-like, iterable object.
+
+## Syntax
+```javascript
+var db = new Noodle(dataset, labels)
+```
+
+## Parameter Values
+| Parameter | Description |
+| :-------- | :---------- |
+| dataset | the data to work with |
+| labels | Array of column labels (optional)|
+
 ### Example
 ```javascript
 var items = [
