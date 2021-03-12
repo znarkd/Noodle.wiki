@@ -41,5 +41,5 @@ db1.GenerateView();
 var page = 1;
 var line = 1;
 var bfi = 2;
-db1.PutValue(“Thing”, page, line, bfi);  // Revises the 3 rows “Animal” rows
+db1.PutValue(“Thing”, page, line, bfi);  // Revises the 3 “Animal” rows
 ```
