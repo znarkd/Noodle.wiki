@@ -10,13 +10,14 @@ None
 
 ## Example
 ```javascript
-var phantomData = [];
-phantomData.length = function() { return 1000; }
-phantomData.LineValue = function(line, bfi) {
+// A simulated dataset
+var simData = [];
+simData.length = function() { return 1000; }
+simData.LineValue = function(line, bfi) {
   if (bfi === 1) return line;
   return String.fromCharCode((line%26)+65);
 }
-phantom.PutLineValue = function() {};
+simData.PutLineValue = function() {};
 
 var db1 = new Noodle(phantomData, ["Num", "Char"]);
 ```
