@@ -19,5 +19,5 @@ simData.LineValue = function(line, bfi) {
 }
 simData.PutLineValue = function() {};
 
-var db1 = new Noodle(phantomData, ["Num", "Char"]);
+var db1 = new Noodle(simData, ["Num", "Char"]);
 ```
