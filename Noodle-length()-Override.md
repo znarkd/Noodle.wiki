@@ -10,7 +10,7 @@ None
 
 ## Example
 ```javascript
-var phantomData = {};
+var phantomData = [];
 phantomData.length = function() { return 1000; }
 phantomData.LineValue = function(line, bfi) {
   if (bfi === 1) return line;
