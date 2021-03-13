@@ -14,8 +14,9 @@ var phantomData = {};
 phantomData.length = function() { return 1000; }
 phantomData.LineValue = function(line, bfi) {
   if (bfi === 1) return line;
-  
+  return String.fromCharCode((line%26)+65);
 }
+phantom.PutLineValue = function() {};
 
 var db1 = new Noodle(phantomData, ["Num", "Char"]);
 ```
