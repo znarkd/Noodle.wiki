@@ -11,7 +11,7 @@ None
 ## Example
 ```javascript
 // A simulated dataset
-var simData = [];
+var simData = {};
 simData.length = function() { return 1000; }
 simData.LineValue = function(line, bfi) {
   if (bfi === 1) return line;
