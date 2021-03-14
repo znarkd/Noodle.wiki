@@ -1,4 +1,4 @@
->Returns the number of pages in a data view page
+>Returns the number of pages in a data view
 
 ## Syntax
 ```javascript
