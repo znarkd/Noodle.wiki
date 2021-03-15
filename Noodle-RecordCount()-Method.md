@@ -1,4 +1,6 @@
-> Returns the number of records (rows) represented by a Page, Line combination
+>Returns the number of records (rows) represented by a Page, Line combination.
+
+>The data view must contain at least one columnar field.
 
 ## Syntax
 ```javascript
