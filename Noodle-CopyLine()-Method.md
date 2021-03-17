@@ -26,13 +26,13 @@ var items = [
 ];
 var db1 = new Noodle(items, ["Seq","Category","Item","Count"]);
 
-// Create a new data view, Items by Category
+// Create a new data view, Category values
 db1.InitializeView();
-db1.EnterHeader(2);
-db1.EnterColumnar(3);
+db1.EnterColumnar(2);
 db1.GenerateView();
 
-// The “Bird” row is copied (because it is first in the sort order)
+// Each line represents all the rows with that Category value.
+// The three “Animal” rows are copied (because they are first in the sort order)
 var page = 1;
 var line = 1;
 db1.CopyLine(page, line);
