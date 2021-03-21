@@ -1,4 +1,6 @@
->Construct a new data view composed of fields that were specified with calls to EnterHeader and EnterColumnar.
+>Construct a new data view composed of fields that were specified with calls to EnterHeader and EnterColumnar.  Data is sorted and grouped by the specified fields.
+
+>Data sources may implement the [Compare](https://github.com/znarkd/Noodle/wiki/Noodle-Compare()-Override) method to support customized sorting and grouping of data.
 
 ## Syntax
 ```javascript
