@@ -2,7 +2,7 @@
 
 ## Syntax
 ```javascript
-this.length = function() { ... }
+length = function() { ... }
 ```
 
 ## Parameter Values
