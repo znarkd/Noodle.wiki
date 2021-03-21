@@ -2,7 +2,7 @@
 
 ## Syntax
 ```javascript
-this.PutLineValue = function(val, line, bfi) { ... }
+PutLineValue = function(val, line, bfi) { ... }
 ```
 
 ## Parameter Values
