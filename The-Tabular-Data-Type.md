@@ -58,4 +58,6 @@ Suppose that the Answer column is converted to tabular.  Our sample dataset woul
 >The tabular data type is a feature of the NoodleDatabase object, Noodle's preferred file format.
 >
 >JavaScript uses double-precision (64-bit) floating point numbers.  For this reason, the NoodleDatabase object uses packed binary numbers when storing table reference numbers.  In the small example above, 1 byte suffices.  This allows for 255 table entries.  Two byte reference numbers allow for 65535 entries.
+>
+>During editing, new table entries are appended, so these items sort last.  When saving the dataset, stale table entries are removed, the table is resorted, and new reference numbers are assigned to the dataset rows.
 
