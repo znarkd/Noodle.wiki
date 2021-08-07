@@ -30,7 +30,7 @@ items.Compare = function(data, a, b, sortFields) {
   var i, fx, rc;
   var aRow = data[a], bRow = data[b];
   for (i = 0; i < sortFields.length; i++) {
-    fx = sortColumns[i] - 1;
+    fx = sortFields[i] - 1;
     if (fx === 0 || fx === 3) {
       rc = aRow[fx] - bRow[fx];
       if (rc != 0)
