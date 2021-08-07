@@ -19,7 +19,7 @@ Consider the following data set
 The sort process is started by first creating two arrays, group and nextLine.  The length of each array matches the length of the data set.
 
 Next, the algorithm determines the natural groupings found within the data set.  Each group represents a sorted run of data set rows.  The best case is that there is only one grouping; i.e. the data was already in sort order.  At worst case, the number of groups equals the number of rows in the data set.
-Experience has shown that the first case is much more likely than the latter.
+Experience has shown that the first, best case is much more likely than the latter.
 
 ### A JavaScript implementation
 ```javascript
