@@ -1,6 +1,6 @@
 >Use Noodle to construct dynamic data views of tabular data. It provides set-based data retrieval and updates without SQL.
 >
->Noodle may be used with any array-like, object.
+>Noodle may be used with any array-like object.
 
 ## Syntax
 ```javascript
