@@ -8,4 +8,4 @@
 
 [the Tabular Data Type](https://github.com/znarkd/Noodle/wiki/The-Tabular-Data-Type)
 
-[Natural-Merge Sort with Lists](https://github.com/znarkd/Noodle/wiki/Natural-Merge-Sort-with-Lists)
+[Natural Merge Sort with Lists](https://github.com/znarkd/Noodle/wiki/Natural-Merge-Sort-with-Lists)
