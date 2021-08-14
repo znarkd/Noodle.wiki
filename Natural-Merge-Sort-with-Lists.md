@@ -84,7 +84,7 @@ The first element of group is the line number of the first data row in the sort 
 // rank may also keep the sort sequence.
 // rank[i]=n; where n is the ith member of the sorted list.
 //
-// list = The list to sort
+// list = The data list to sort
 // compareFunc = Comparison function
 // sortColumns = the list columns to sort by
 
