@@ -1,4 +1,6 @@
 When working with tabular data, it is very often more economical to represent a data sort with a [list](https://github.com/znarkd/Noodle/wiki/List-Processing-Structures) than it is to physically rearrange the data.
+<br>
+</br>
 
 Consider the following data set
 
@@ -13,17 +15,67 @@ Consider the following data set
 >| *7* |Animal|Dog|
 >| *8* |Mineral|Ruby|
 >| *9* |Mineral|Quartz|
+<br>
+</br>
 
 ### The sorting algorithm
 
 The calling process should allocate two arrays for storing the sort results, group and nextLine.  The length of each array matches the length of the data set.
 
-The sorting algorithm starts by determining natural groupings found within the data set.  Each group represents a sorted run of adjacent data set rows.
+The sorting algorithm starts by determining natural groupings found within the data set.  Each group represents a sorted run of adjacent data set rows.  In our example, four natural groupings exist.  They are reflected in the group/nextLine list.
 
+>| *element* |Category|Item| |group|nextLine|
+>|:-:|---|---|---|:-:|:-:|
+>| *1* |Vegetable|Tree| |1|0|
+>| *2* |Animal|Bird| |2|3|
+>| *3* |Mineral|Diamond| |6|4|
+>| *4* |Vegetable|Flower| |9|5|
+>| *5* |Vegetable|Grass| | |0|
+>| *6* |Animal|Cat| | |7|
+>| *7* |Animal|Dog| | |8|
+>| *8* |Mineral|Ruby| | |0|
+>| *9* |Mineral|Quartz| | |0|
+<br>
+</br>
 
+The next step in the sort process is to repeatedly merge adjacent sub-lists to produce new sorted sub-lists until there is only one sub-list remaining. This last remaining sub-list represents the sort order of the data.
 
-The best case is that there is only one grouping; i.e. the data was already in sort order.  At worst case, the number of groups equals the number of rows in the data set.
-Experience has shown that the first, best case is much more likely than the latter.
+<br>
+</br>
+
+>| *element* |Category|Item| |group|nextLine|
+>|:-:|---|---|---|:-:|:-:|
+>| *1* |Vegetable|Tree| |2|0|
+>| *2* |Animal|Bird| |6|3|
+>| *3* |Mineral|Diamond| | |4|
+>| *4* |Vegetable|Flower| | |5|
+>| *5* |Vegetable|Grass| | |1|
+>| *6* |Animal|Cat| | |7|
+>| *7* |Animal|Dog| | |9|
+>| *8* |Mineral|Ruby| | |0|
+>| *9* |Mineral|Quartz| | |8|
+> ###### After the first merge pass
+<br>
+</br>
+<br>
+</br>
+
+>| *element* |Category|Item| |group|nextLine|
+>|:-:|---|---|---|:-:|:-:|
+>| *1* |Vegetable|Tree| |2|0|
+>| *2* |Animal|Bird| | |6|
+>| *3* |Mineral|Diamond| | |9|
+>| *4* |Vegetable|Flower| | |5|
+>| *5* |Vegetable|Grass| | |1|
+>| *6* |Animal|Cat| | |7|
+>| *7* |Animal|Dog| | |3|
+>| *8* |Mineral|Ruby| | |4|
+>| *9* |Mineral|Quartz| | |8|
+> ###### After the second (and last) merge pass.  The data is sorted.
+
+The first element of group is the line number of the first data row in the sort order, in this case 2.  We go to the second element of nextLine to see that the next row number in the sort is 6.  We go to the sixth element of nextLine to see that the next row number is 7, and so on.  A nextLine value of zero (0) signifies the end of the list.
+<br>
+</br>
 
 ### A JavaScript implementation
 ```javascript
@@ -163,6 +215,8 @@ Roots.mrsort = function(list, compareFunc, sortColumns, group, nextLine, rank) {
       ngroup = npair;
 
   } // Next pass for merge process
+
+  // The data is sorted
 
   // Derive table item rankings (optional)
 
