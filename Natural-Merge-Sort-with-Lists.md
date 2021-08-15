@@ -79,25 +79,25 @@ The first element of group is the line number of the first data row in the sort 
 
 ### A JavaScript implementation
 ```javascript
-// Sort list items.  group and nextLine keep the new sort sequence.
+// Sort data items.  group and nextLine keep the new sort sequence.
 //
 // rank may also keep the sort sequence.
-// rank[i]=n; where n is the ith member of the sorted list.
+// rank[i]=n; where n is the ith member of the sorted data.
 //
-// list = The data list to sort
+// data = The data to sort
 // compareFunc = Comparison function
-// sortColumns = the list columns to sort by
+// sortColumns = the data columns to sort by
 
-Roots.mrsort = function(list, compareFunc, sortColumns, group, nextLine, rank) {
+Roots.mrsort = function(data, compareFunc, sortColumns, group, nextLine, rank) {
   var count;
-  if (typeof list.length === "function")
-    count = list.length();
+  if (typeof data.length === "function")
+    count = data.length();
   else
-    count = list.length;
+    count = data.length;
   if (count <= 0)
     throw "Roots.mrsort: Bad input!";
 
-  // Only one item in list?
+  // Only one item in data?
   if (count === 1) {
     group[0] = 1;
     nextLine[0] = 0;
@@ -116,7 +116,7 @@ Roots.mrsort = function(list, compareFunc, sortColumns, group, nextLine, rank) {
 
   for (a = 0, b = 1; b < count; ++a, ++b) {
 
-    if (compareFunc(list, b, a, sortColumns) < 0) {
+    if (compareFunc(data, b, a, sortColumns) < 0) {
 
       // New group
       group[++g] = b + 1;
@@ -142,7 +142,7 @@ Roots.mrsort = function(list, compareFunc, sortColumns, group, nextLine, rank) {
       b = group[++g];
 
       // Initial compare
-      if (compareFunc(list, b-1, a-1, sortColumns) < 0) {
+      if (compareFunc(data, b-1, a-1, sortColumns) < 0) {
 
         // b is the 1st member of a new group
         group[pair] = b;
@@ -174,7 +174,7 @@ Roots.mrsort = function(list, compareFunc, sortColumns, group, nextLine, rank) {
       for (;;) {
 
         // Append b to an established group
-        if (compareFunc(list, b-1, a-1, sortColumns) < 0) {
+        if (compareFunc(data, b-1, a-1, sortColumns) < 0) {
           nextLine[last - 1] = b;
           last = b;
           b = nextLine[b - 1];
