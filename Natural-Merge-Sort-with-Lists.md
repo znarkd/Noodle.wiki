@@ -144,7 +144,7 @@ Roots.mrsort = function(data, compareFunc, sortColumns, group, nextLine, rank) {
       // Initial compare
       if (compareFunc(data, b-1, a-1, sortColumns) < 0) {
 
-        // b is the 1st member of a new group
+        // B is the 1st member of a new group
         group[pair] = b;
         last = b;
         b = nextLine[b - 1];
@@ -173,7 +173,7 @@ Roots.mrsort = function(data, compareFunc, sortColumns, group, nextLine, rank) {
 
       for (;;) {
 
-        // Append b to an established group
+        // Append B to an established group
         if (compareFunc(data, b-1, a-1, sortColumns) < 0) {
           nextLine[last - 1] = b;
           last = b;
