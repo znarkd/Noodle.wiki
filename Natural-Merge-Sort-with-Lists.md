@@ -1,4 +1,4 @@
-When working with tabular data, it is very often more economical to represent a data sort with a [list](https://github.com/znarkd/Noodle/wiki/List-Processing-Structures) than it is to physically rearrange the data.
+A natural merge sort takes advantage of the fact that random input data will have many short runs of rows that just happen to be sorted.  This version of the sort algorithm uses [lists](https://github.com/znarkd/Noodle/wiki/List-Processing-Structures) to represent the data's sort order.  Using a list to show the sort order is often more economical than physically rearranging the data.
 <br>
 </br>
 
