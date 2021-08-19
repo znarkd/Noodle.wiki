@@ -20,7 +20,7 @@ Consider the following data set
 
 ### The sorting algorithm
 
-The calling process should allocate two arrays for storing the sort results, group and nextLine.  The length of each array matches the length of the data set.
+The algorithm requires two arrays for storing the sort results, group and nextLine.  The length of each array matches the length of the data set.
 
 The sorting algorithm starts by determining natural groupings found within the data set.  Each group represents a sorted run of adjacent data set rows.  In our example, four natural groupings exist.  They are reflected in the group/nextLine list.
 
