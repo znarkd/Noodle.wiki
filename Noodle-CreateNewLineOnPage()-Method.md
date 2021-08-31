@@ -1,6 +1,7 @@
 >Create a new line within the columnar portion of a data view page.
 
-> Adds a new row to the dataset.
+> Adds a new row to the dataset.  The header values of the new row match the values of the specified page.
+> The columnar values of the new row are blank.
 
 ## Syntax
 ```javascript
