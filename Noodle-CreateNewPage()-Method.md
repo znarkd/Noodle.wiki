@@ -1,6 +1,6 @@
 >Create a new page within the header portion of a data view page.
 
-> Adds a new row to the dataset.
+> Adds a new, blank row to the dataset.
 
 ## Syntax
 ```javascript
