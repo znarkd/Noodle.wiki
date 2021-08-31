@@ -1,4 +1,4 @@
->Removes the records (rows) represented by a Page, Line combination.
+>Removes the records (rows) represented by a data view page, line combination.
 
 >The data view must contain at least one columnar field.
 
