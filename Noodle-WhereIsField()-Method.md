@@ -1,6 +1,6 @@
 >Returns the location of a field within the current data view.
 
-> Return values:
+> Location values:
 >| Location |value| 
 >|:-:|:-:|
 >| HEADER_FIELD |1|
