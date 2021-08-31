@@ -33,6 +33,6 @@ db1.EnterHeader(2);
 db1.EnterColumnar(3);
 db1.GenerateView();
 
-// Delete all rows of the 1st category; in this case all "Animal" rows.
+// Delete all rows of the first category; in this case all "Animal" rows.
 db1.DeletePage(1);
 ```
