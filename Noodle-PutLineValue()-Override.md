@@ -37,7 +37,7 @@ db1.EnterHeader(2);
 db1.EnterColumnar(3);
 db1.GenerateView();
 
-// Revise a columnar value
+// Revise the Item value of the first row in the data view
 var page = 1;
 var line = 1;
 var bfi = 3;
