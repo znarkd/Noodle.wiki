@@ -39,8 +39,7 @@ db1.EnterHeader(2);
 db1.EnterColumnar(3);
 db1.GenerateView();
 
-// 
-Where is Item?
+// Where is Item?
 var location = db1.WhereIsField(3);  // Returns COLUMNAR_FIELD
 
 if (location & COLUMNAR_FIELD) {
