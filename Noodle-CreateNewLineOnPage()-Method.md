@@ -1,5 +1,7 @@
 >Create a new line within the columnar portion of a data view page.
 
+> Adds a new row to the dataset.
+
 ## Syntax
 ```javascript
 CreateNewLineOnPage(page)
