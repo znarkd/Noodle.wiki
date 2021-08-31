@@ -1,5 +1,5 @@
 # Noodle
-> Construct dynamic data views of tabular data
+> Use Noodle as an in-memory database for your JavaScript application
 
 ## Install
 Clone or download the Noodle repository to create a local copy on your computer.
