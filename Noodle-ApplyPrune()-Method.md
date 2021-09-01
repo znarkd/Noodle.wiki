@@ -41,7 +41,7 @@ db1.GenerateView();
 if (db1.PruneBracket(0, "value", 2, "Vegetable", {"match": "keep"}))
   return;
 
-// Apply the prune.  All rows outside of the keep set are removed from view.
+// Apply the prune.  Only rows within the "keep" set are shown in the view.
 if (db1.ApplyPrune("keep"))
   return;
 ```
