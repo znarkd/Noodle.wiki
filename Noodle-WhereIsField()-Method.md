@@ -43,6 +43,9 @@ db1.GenerateView();
 var location = db1.WhereIsField(3);  // Returns COLUMNAR_FIELD
 
 if (location & COLUMNAR_FIELD) {
-   // do something
+  // do something
+}
+else if (location & HEADER_FIELD) {
+  // do something else
 }
 ```
