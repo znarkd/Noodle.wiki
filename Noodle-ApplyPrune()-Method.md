@@ -37,7 +37,7 @@ db1.EnterColumnar(3);
 db1.GenerateView();
 
 // Select all rows with Category = "Vegetable"
-// Mark the matching rows in the "keep" set bitstring
+// Save (mark) the matching rows in the "keep" set bitstring
 if (db1.PruneBracket(0, "value", 2, "Vegetable", {"match": "keep"}))
   return;
 
