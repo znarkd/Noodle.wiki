@@ -227,3 +227,78 @@ Roots.mrsort = function(data, compareFunc, sortColumns, group, nextLine, rank) {
     rank[i++] = a;
 }
 ```
+
+### Benchmark Example
+```javascript
+    // Create some sample data
+
+    var zData = [];
+    var i, d;
+    var letters = [
+      'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M',
+      'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z'
+    ];
+    var noyes = ["No", "Yes"]
+
+    for (i = 0; i < 20000; i++) {
+      d = (zData[i] = {});
+      d["YN"] = noyes[Math.floor(Math.random() * 2)];
+      d["String3"] = letters[Math.floor(Math.random() * 26)] +
+        letters[Math.floor(Math.random() * 26)] +
+        letters[Math.floor(Math.random() * 26)];
+      d["Char1"] = letters[Math.floor(Math.random() * 26)];
+      d["Seq"] = i + 1;
+      d["RNum"] = Math.random() * 10000;
+      d["Num"] = Math.floor((Math.random() * 100) + 1);
+      d["Date"] = Date.now();
+      d["Count"] = 1;
+    }
+    var mKeys = Object.keys(zData[0]);
+
+    var first, sf = [1,2,3];
+    var nextLine = [];
+    var group = [];
+    Roots.xpand(nextLine, 20000);
+    Roots.xpand(group, 20000);
+
+    // Comparison function.  Calling sequence for mrsort
+    var mycompare1 = function(a,b,sf) {
+      var fx;
+      for (var i = 0; i < sf.length; i++) {
+        fx = mKeys[sf[i] - 1];
+        rc = a[fx].localeCompare(b[fx]);
+        if (rc != 0)
+          return rc;
+      }
+      return 0;
+    }
+
+    // Same comparison function minus sortby array parameter (use global sf instead)
+    var mycompare2 = function(a,b) {
+      var fx;
+      for (var i = 0; i < sf.length; i++) {
+        fx = mKeys[sf[i] - 1];
+        rc = a[fx].localeCompare(b[fx]);
+        if (rc != 0)
+          return rc;
+      }
+      return 0;
+    }
+
+    // Test mrsort vs array.sort
+
+    try {
+      var t1 = performance.now();
+      Roots.mrsort(zData, mycompare1, sf, group, nextLine);
+      var t2 = performance.now();
+
+      var t3 = performance.now();
+      zData.sort(mycompare2);
+      var t4 = performance.now();
+    
+      alert("mrsort: " + (t2-t1).toString() + "   array.sort: " + (t4-t3).toString());
+    }
+    catch(err) {
+      alert(err);
+    }
+```
