@@ -1,5 +1,5 @@
 # Noodle
-> Use Noodle as an in-memory database for your JavaScript application
+> Noodle is an in-memory database for JavaScript applications.
 
 ## Install
 Clone or download the Noodle repository to create a local copy on your computer.
