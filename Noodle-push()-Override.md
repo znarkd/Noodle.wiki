@@ -10,12 +10,13 @@ push = function(item) { ... }
 ## Parameter Values
 | Parameter | Description |
 | :-------- | :---------- |
-| item| The item to add, an array or object |
+| item| The item to add, an array or object.  The datasource may ignore the parameter.  |
 
 ## Example
 ```javascript
 var items = {
-  count: 9,
+  name: "Test",
+  nline: 9,
   data: [
     ["1","Vegetable","Tree","1"],
     ["2","Animal","Bird","1"],
@@ -29,7 +30,8 @@ var items = {
   ]
 ];
 items.push = function(item) {
-  this.data.push(item);
+  // In this case, item is a placeholder.  We ignore it.
+  this.nline = this.data.push([]);
 }
 
 var db1 = new Noodle(items, ["Seq","Category","Item","Count"]);
@@ -41,5 +43,5 @@ db1.EnterColumnar(3);
 db1.GenerateView();
 
 // Add a new row to page one
-var nrows = db1.CreateNewLineOnPage(1);  // Makes the following call: items.push([]);
+var nrows = db1.CreateNewLineOnPage(1);  // Makes the following call: items.push({});
 ```
