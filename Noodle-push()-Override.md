@@ -28,7 +28,7 @@ var items = {
     ["8","Mineral","Ruby","1"],
     ["9","Mineral","Quartz","1"]
   ]
-];
+};
 items.push = function(item) {
   // In this case, item is a placeholder.  We ignore it.
   this.nline = this.data.push([]);
