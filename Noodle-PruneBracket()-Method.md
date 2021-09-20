@@ -15,7 +15,7 @@ ApplyPrune(inputs, operation, bfi, values, outputs)
 | operation | prune operation; "value", "range", "scan", "mask", or "compare" |
 | bfi | The column to select from |
 | values | An array of values to use in the selection process |
-| outputs | output sets; "match", "leftover", "greaterthan", or "lessthan" |
+| outputs | The output sets to save; "match", "leftover", "greaterthan", or "lessthan" |
 
 ## Example
 ```javascript
