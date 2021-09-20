@@ -1,6 +1,6 @@
 >Select data from the requested input sets.  Non-matching data is discarded from the data view.  
-The data isn't physically deleted, just marked as "pruned" out.
-
+>The data isn't physically deleted, just marked as "pruned" out.
+>
 >Returns 0 (zero) on success.  Returns -1 if there is no match.
 
 
