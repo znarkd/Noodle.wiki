@@ -1,7 +1,7 @@
 >Removes the records (rows) represented by a data view page, line combination.
-
+>
 >The data view must contain at least one columnar field.
-
+>
 >The rows are removed from the user's view and marked for deletion.  The actual deletion takes place when the database is saved.
 
 ## Syntax
