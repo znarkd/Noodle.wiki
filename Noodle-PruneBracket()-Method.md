@@ -1,5 +1,7 @@
 >Create data selection sets.  One "prunes" to select desired data rows, or to discard unwanted rows.
 >
+>Implement a [PruneValues](https://github.com/znarkd/Noodle/wiki/Noodle-PruneValues()-Override) method in the data source to customize PruneBracket.
+>
 >Returns 0 (zero) on success.  Returns -1 if an error occurs.
 
 #### Prune operations
