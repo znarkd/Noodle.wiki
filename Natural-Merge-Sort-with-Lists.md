@@ -2,7 +2,7 @@ A natural merge sort takes advantage of the fact that random input data will hav
 <br>
 </br>
 
-Consider the following data set
+Consider the following data set which we'll sort by Category and Item
 
 >| *element* |Category|Item|
 >|:-:|---|---|
