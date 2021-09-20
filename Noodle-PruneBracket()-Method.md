@@ -39,9 +39,9 @@ db1.EnterHeader(2);
 db1.EnterColumnar(3);
 db1.GenerateView();
 
-// Select all rows with Category = "Vegetable"
+// Select all rows with Category = "Animal" or Category = "Vegetable"
 // Save (mark) the matching rows in the set named "keep."
 // The non-matching (leftover) rows are contained in the "drop" set.
-if (db1.PruneBracket(0, "value", 2, "Vegetable", {"match": "keep", "leftover" : "drop"}))
+if (db1.PruneBracket(0, "value", 2, ["Animal","Vegetable"], {"match": "keep", "leftover" : "drop"}))
   return;
 ```
