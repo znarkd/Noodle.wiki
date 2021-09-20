@@ -4,7 +4,24 @@
 >
 >Returns 0 (zero) on success.  Returns -1 if an error occurs.
 
-#### Prune operations
+
+## Syntax
+```javascript
+ApplyPrune(inputs, operation, bfi, values, outputs)
+```
+
+## Parameter Values
+| Parameter | Description |
+| :-------- | :---------- |
+| inputs | An array of prune set keys.  Select from rows contained within the input sets. |
+| operation | prune operation; "value", "range", "scan", "mask", "regex", or "compare" |
+| bfi | Index of the column to select from; or for the compare operation, the two columns to compare. |
+| values | An array of values to use in the selection process |
+| outputs | The output sets to retain; "match", "leftover", "greater_than", or "less_than" |
+
+<br></br>  
+
+### Prune operations
 
 ###### value
 ```text
@@ -35,19 +52,6 @@ Synonym for regex operation
 ```
 Compare two columns.  Retain match, greater_than, or less_than sets.
 ``` 
-## Syntax
-```javascript
-ApplyPrune(inputs, operation, bfi, values, outputs)
-```
-
-## Parameter Values
-| Parameter | Description |
-| :-------- | :---------- |
-| inputs | An array of prune set keys.  Select from rows contained within the input sets. |
-| operation | prune operation; "value", "range", "scan", "mask", "regex", or "compare" |
-| bfi | Index of the column to select from; or for the compare operation, the two columns to compare. |
-| values | An array of values to use in the selection process |
-| outputs | The output sets to retain; "match", "leftover", "greater_than", or "less_than" |
 
 ## Example
 ```javascript
