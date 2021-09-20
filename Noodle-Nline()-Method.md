@@ -1,5 +1,5 @@
 >Returns the number of lines (rows) in the dataset.
-
+>
 >Custom data sources may implement the [length](https://github.com/znarkd/Noodle/wiki/Noodle-length()-Override) method to support this function.
 
 ## Syntax
