@@ -1,5 +1,5 @@
 >A call to GetDataType returns "String" unless the data source has an override function.
-
+>
 >Implement a [GetDataType](https://github.com/znarkd/Noodle/wiki/Noodle-GetDataType()-Override) method in the data source to customize GetDataType.
 
 ## Syntax
