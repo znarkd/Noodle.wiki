@@ -1,8 +1,38 @@
->Create data selection sets.  One "prunes" to select desired data rows, or to discard unwanted rows.  
-
+>Create data selection sets.  One "prunes" to select desired data rows, or to discard unwanted rows.
+>
 >Returns 0 (zero) on success.  Returns -1 if an error occurs.
 
+#### Prune operations
 
+###### value
+```text
+Select values that equal a given value.  Retain either match or leftover (non-matching) sets.
+```
+
+###### range
+```
+Select values that fall within a range pair.  Retain either match or leftover sets.
+```  
+
+###### scan
+```
+Select values that contain a specified string.  Retain either match or leftover sets.
+```
+
+###### regex
+```
+Select values that match a regular expression.  Retain either match or leftover sets.
+```
+
+###### mask
+```
+Synonym for regex operation
+```
+
+###### compare 
+```
+Compare two columns.  Retain match, greater_than, or less_than sets.
+``` 
 ## Syntax
 ```javascript
 ApplyPrune(inputs, operation, bfi, values, outputs)
@@ -12,10 +42,10 @@ ApplyPrune(inputs, operation, bfi, values, outputs)
 | Parameter | Description |
 | :-------- | :---------- |
 | inputs | An array of prune set keys.  Select from rows contained within the input sets. |
-| operation | prune operation; "value", "range", "scan", "mask", or "compare" |
-| bfi | The column to select from |
+| operation | prune operation; "value", "range", "scan", "mask", "regex", or "compare" |
+| bfi | Index of the column to select from; or for the compare operation, the two columns to compare. |
 | values | An array of values to use in the selection process |
-| outputs | The output sets to save; "match", "leftover", "greaterthan", or "lessthan" |
+| outputs | The output sets to retain; "match", "leftover", "greater_than", or "less_than" |
 
 ## Example
 ```javascript
