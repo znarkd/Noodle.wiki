@@ -1,5 +1,5 @@
 >Reverse the position of all bits in an input set.
-
+>
 >Returns 0 (zero) on success.  Returns -1 if the input set doesn't exist.
 
 
