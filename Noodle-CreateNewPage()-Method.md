@@ -1,7 +1,7 @@
 >Create a new page within the header portion of a data view page.
-
+>
 > Adds a new, blank row to the dataset.
-
+>
 > The data source should implement a [push](https://github.com/znarkd/Noodle/wiki/Noodle-push()-Override) method if it is not an array.
 
 ## Syntax
