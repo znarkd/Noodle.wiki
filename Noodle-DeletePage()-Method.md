@@ -1,5 +1,5 @@
 >Removes the records (rows) represented within a data view page.
-
+>
 >The records are removed from the user's view and marked for deletion.  The actual deletion takes place when the database is saved.
 
 ## Syntax
