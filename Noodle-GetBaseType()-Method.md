@@ -1,5 +1,5 @@
 >Returns the dataset type
-
+>
 >Dataset types include: "Array", "Object", and "NoodleDatabase"
 
 ## Syntax
