@@ -12,7 +12,7 @@ WriteCsvFile(fn, separator, save)
 | :-------- | :---------- |
 | fn | Output file name |
 | separator | The separator character used in the CSV output |
-| save | Download the output? |
+| save | Boolean, download the output? |
 
 
 ## Example
