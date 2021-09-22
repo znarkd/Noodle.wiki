@@ -1,4 +1,4 @@
->Create an XML file using the current data view.
+>Create an XML report file using the current data view.  The output file includes a link to the [report.xsl](https://github.com/znarkd/Noodle/blob/master/report.xsl) stylesheet.
 >
 >If the save parameter is true, the file is downloaded via the web browser.  Otherwise, the output is returned to the caller.
 
