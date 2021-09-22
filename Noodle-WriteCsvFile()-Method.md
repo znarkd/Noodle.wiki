@@ -40,7 +40,7 @@ db1.GenerateView();
 if (db1.PruneBracket(0, "value", 2, "Animal", {"match": "keep"}))
   return;
 
-// Apply the prune
+// Apply the prune.  Only "Animal" rows are active.
 if (db1.ApplyPrune("keep"))
   return;
 
