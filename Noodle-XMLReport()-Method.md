@@ -29,7 +29,7 @@ var items = [
   ["8","Mineral","Ruby","1"],
   ["9","Mineral","Quartz","1"]
 ];
-var db1 = new Noodle(items, ["Number","Category","Item","Count"]);
+var db1 = new Noodle(items, ["Seq","Category","Item","Count"]);
 
 // Create a new data view, Items by Category
 db1.InitializeView();
@@ -48,60 +48,60 @@ db1.XMLReport("Items by Category", "Output.xml", 0, 1);
 <?xml-stylesheet type="text/xsl" href="report.xsl"?>
 <report date="9/22/2021">
 <title>Items by Category</title>
-<page seq="1">
+<page number="1">
 <header>
 <field name="Category">Animal</field>
 </header>
 <detail>
 <line>
 <field name="Item">Bird</field>
-<field name="Number">2</field>
+<field name="Seq">2</field>
 </line>
 <line>
 <field name="Item">Cat</field>
-<field name="Number">6</field>
+<field name="Seq">6</field>
 </line>
 <line>
 <field name="Item">Dog</field>
-<field name="Number">7</field>
+<field name="Seq">7</field>
 </line>
 </detail>
 </page>
-<page seq="2">
+<page number="2">
 <header>
 <field name="Category">Mineral</field>
 </header>
 <detail>
 <line>
 <field name="Item">Diamond</field>
-<field name="Number">3</field>
+<field name="Seq">3</field>
 </line>
 <line>
 <field name="Item">Quartz</field>
-<field name="Number">9</field>
+<field name="Seq">9</field>
 </line>
 <line>
 <field name="Item">Ruby</field>
-<field name="Number">8</field>
+<field name="Seq">8</field>
 </line>
 </detail>
 </page>
-<page seq="3">
+<page number="3">
 <header>
 <field name="Category">Vegetable</field>
 </header>
 <detail>
 <line>
 <field name="Item">Flower</field>
-<field name="Number">4</field>
+<field name="Seq">4</field>
 </line>
 <line>
 <field name="Item">Grass</field>
-<field name="Number">5</field>
+<field name="Seq">5</field>
 </line>
 <line>
 <field name="Item">Tree</field>
-<field name="Number">1</field>
+<field name="Seq">1</field>
 </line>
 </detail>
 </page>
