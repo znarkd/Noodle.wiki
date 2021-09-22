@@ -1,5 +1,5 @@
 > Add a new item to the dataset.
-
+>
 > **Only implement this override if the data source is not an array.**
 
 ## Syntax
