@@ -66,7 +66,7 @@ var db1 = new Noodle(items, ["Seq","Category","Item","Count"]);
 | [ResetPrune()](https://github.com/znarkd/Noodle/wiki/Noodle-ResetPrune()-Method) | Remove all prune sets.  Show all active rows. |
 | [stringify()](https://github.com/znarkd/Noodle/wiki/Noodle-stringify()-Method) | Create a JSON string representation of the dataset for data exchange or saving |
 | [WhereIsField()](https://github.com/znarkd/Noodle/wiki/Noodle-WhereIsField()-Method) | Returns the location of a field within the current data view |
-| [WriteCsvFile()](https://github.com/znarkd/Noodle/wiki/Noodle-WriteCsvFile()-Method) | Create a CSV file from the current data view |
+| [WriteCsvFile()](https://github.com/znarkd/Noodle/wiki/Noodle-WriteCsvFile()-Method) | Create a CSV file composed of all active rows |
 | [XMLReport()](https://github.com/znarkd/Noodle/wiki/Noodle-XMLReport()-Method) | Create an XML file that represents the current screen's data view |
 
 ### Data Source Overrides
