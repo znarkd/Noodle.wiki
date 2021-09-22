@@ -12,7 +12,7 @@ ApplyPrune(inputs)
 ## Parameter Values
 | Parameter | Description |
 | :-------- | :---------- |
-| inputs| An array of prune set keys |
+| inputs| A set key value, or an array of set keys |
 
 ## Example
 ```javascript
