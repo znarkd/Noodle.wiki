@@ -32,10 +32,10 @@ ApplyPrune(inputs, operation, bfi, values, outputs)
 ## Parameter Values
 | Parameter | Description |
 | :-------- | :---------- |
-| inputs | An array of prune set keys.  Select from rows contained within the input sets. |
+| inputs | A set key value, or an array of set keys.  Select from rows contained within the input sets. Use 0 to select from all active rows. |
 | operation | prune operation; "value", "range", "scan", "mask", "regex", or "compare" |
 | bfi | Index of the column to select from; or for the compare operation, the two columns to compare. |
-| values | An array of values to use in the selection process |
+| values | Values to use in the selection process |
 | outputs | The output sets to retain; "match", "leftover", "greater_than", or "less_than" |
 
 
