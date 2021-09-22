@@ -4,6 +4,25 @@
 >
 >Returns 0 (zero) on success.  Returns -1 if an error occurs.
 
+### Prune operations
+
+###### value
+>Select values that equal a given value.  Retain either match or leftover (non-matching) sets.
+
+###### range
+>Select values that fall within a range pair.  Retain either match or leftover sets.
+
+###### scan
+>Select values that contain a specified string.  Retain either match or leftover sets.
+
+###### regex
+>Select values that match a regular expression.  Retain either match or leftover sets.
+
+###### mask
+>Synonym for regex operation
+
+###### compare 
+>Compare two columns.  Retain match, greater_than, or less_than sets.
 
 ## Syntax
 ```javascript
@@ -19,39 +38,6 @@ ApplyPrune(inputs, operation, bfi, values, outputs)
 | values | An array of values to use in the selection process |
 | outputs | The output sets to retain; "match", "leftover", "greater_than", or "less_than" |
 
-<br></br>  
-
-### Prune operations
-
-###### value
-```text
-Select values that equal a given value.  Retain either match or leftover (non-matching) sets.
-```
-
-###### range
-```
-Select values that fall within a range pair.  Retain either match or leftover sets.
-```  
-
-###### scan
-```
-Select values that contain a specified string.  Retain either match or leftover sets.
-```
-
-###### regex
-```
-Select values that match a regular expression.  Retain either match or leftover sets.
-```
-
-###### mask
-```
-Synonym for regex operation
-```
-
-###### compare 
-```
-Compare two columns.  Retain match, greater_than, or less_than sets.
-``` 
 
 ## Example
 ```javascript
