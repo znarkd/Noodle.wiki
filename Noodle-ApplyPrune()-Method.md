@@ -38,7 +38,7 @@ db1.GenerateView();
 
 // Select all rows with Category = "Vegetable"
 // Save (mark) the matching rows in the "keep" set bitstring
-if (db1.PruneBracket(0, "value", 2, ["Vegetable"], {"match": "keep"}))
+if (db1.PruneBracket(0, "value", 2, "Vegetable", {"match": "keep"}))
   return;
 
 // Apply the prune.  Only rows within the "keep" set are shown in the view.
