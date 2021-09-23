@@ -1,6 +1,6 @@
 >Create a JSON string representation of the dataset for data exchange or saving.  Rows marked for deletion are removed from the dataset before creation of the output string.
 >
->One may customize this method by creating a [stringify](https://github.com/znarkd/Noodle/wiki/Noodle-stringify()-Override) function in the dataset object. 
+>One may customize this method by defining a [stringify](https://github.com/znarkd/Noodle/wiki/Noodle-stringify()-Override) function in the dataset object. 
 
 ## Syntax
 ```javascript
