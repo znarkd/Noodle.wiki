@@ -32,3 +32,6 @@ db1.InitializeView();
 db1.EnterColumnar(2);
 db1.GenerateView();
 ```
+
+#### Category list screen
+![Sample data view](https://znarkd.github.io/Noodle/images/EnterColumnar_Sample.jpg)
