@@ -1,7 +1,7 @@
 >Add a field sum to the header portion of a new data view.
 >
 >The data contained in the column specified by bfi is assumed to be numeric.
-Rather than listing each column value, the values are summed.
+Rather than listing each column value, the column values are summarized into a single value.
 >
 >One must call [InitializeView](https://github.com/znarkd/Noodle/wiki/Noodle-InitializeView()-Method) prior to adding fields to a data view.
 
