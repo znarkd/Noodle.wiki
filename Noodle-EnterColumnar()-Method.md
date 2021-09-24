@@ -27,7 +27,7 @@ var items = [
 ];
 var db1 = new Noodle(items, ["Seq","Category","Item","Count"]);
 
-// Create a new data view, Category List
+// Create a new data view, a Category list
 db1.InitializeView();
 db1.EnterColumnar(2);
 db1.GenerateView();
