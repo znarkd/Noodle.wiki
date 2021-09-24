@@ -1,6 +1,6 @@
 >Add a field to the columnar portion of a new data view.
 >
->One must call InitializeView prior to adding fields to a data view.
+>One must call [InitializeView](https://github.com/znarkd/Noodle/wiki/Noodle-InitializeView()-Method) prior to adding fields to a data view.
 
 ## Syntax
 ```javascript
