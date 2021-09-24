@@ -34,3 +34,6 @@ db1.EnterHeader(3);
 db1.EnterHeader(1);
 db1.GenerateView();
 ```
+
+#### All header
+![Sample data view](https://znarkd.github.io/Noodle/images/EnterHeader_Sample.jpg)
