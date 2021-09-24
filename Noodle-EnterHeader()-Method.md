@@ -35,5 +35,5 @@ db1.EnterHeader(1);
 db1.GenerateView();
 ```
 
-#### All header
+#### All header screen, page 1
 ![Sample data view](https://znarkd.github.io/Noodle/images/EnterHeader_Sample.jpg)
