@@ -49,7 +49,7 @@ var db1 = new Noodle(items, ["Seq","Category","Item","Count"]);
 | [GenerateView()](https://github.com/znarkd/Noodle/wiki/Noodle-GenerateView()-Method) | Generate a data view |
 | [GetBaseType()](https://github.com/znarkd/Noodle/wiki/Noodle-GetBaseType()-Method) | Returns the dataset type; i.e. Array, NoodleDatabase, Object, etc. |
 | [GetDataType()](https://github.com/znarkd/Noodle/wiki/Noodle-GetDataType()-Method) | Returns a dataset field's type |
-| [GetEditScreens()](https://github.com/znarkd/Noodle/wiki/Noodle-GetEditScreens()-Method) | Returns edit screen data from a data source |
+| [GetEditScreens()](https://github.com/znarkd/Noodle/wiki/Noodle-GetEditScreens()-Method) | Returns edit screen data |
 | [GetValue()](https://github.com/znarkd/Noodle/wiki/Noodle-GetValue()-Method) | Get a value from the dataset |
 | [InitializeView()](https://github.com/znarkd/Noodle/wiki/Noodle-InitializeView()-Method) | Initialize a data view |
 | [LineCount()](https://github.com/znarkd/Noodle/wiki/Noodle-LineCount()-Method) | Returns the number of lines on a data view page |
