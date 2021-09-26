@@ -59,7 +59,7 @@ var db1 = new Noodle(items, ["Seq","Category","Item","Count"]);
 | [Nline()](https://github.com/znarkd/Noodle/wiki/Noodle-Nline()-Method) | Returns the number of lines (rows) in the dataset |
 | [OpenLine()](https://github.com/znarkd/Noodle/wiki/Noodle-OpenLine()-Method) | Create a new line within the columnar portion of data view page |
 | [PageCount()](https://github.com/znarkd/Noodle/wiki/Noodle-PageCount()-Method) | Returns the number of pages in a data view |
-| [PageLineSeq()](https://github.com/znarkd/Noodle/wiki/Noodle-PageLineSeq()-Method) | Add sequence numbers to the columnar portion of a data view page |
+| [PageLineSeq()](https://github.com/znarkd/Noodle/wiki/Noodle-PageLineSeq()-Method) | Add sequence numbers to a column within the detail portion of a data view page |
 | [PruneBracket()](https://github.com/znarkd/Noodle/wiki/Noodle-PruneBracket()-Method) | Create a prune set |
 | [PutValue()](https://github.com/znarkd/Noodle/wiki/Noodle-PutValue()-Method) | Put a value into the dataset |
 | [RecordCount()](https://github.com/znarkd/Noodle/wiki/Noodle-RecordCount()-Method) | Returns the number of records (rows) represented by a Page, Line combination |
