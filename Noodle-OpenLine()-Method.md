@@ -1,6 +1,6 @@
 >Create a new, blank line within the columnar portion of data view page.
 >
->The new line is inserted at the specified position.  This position is temporary.  If the user changes data view screens, or if the dataset is saved, the line is repositioned to its natural sort location.
+>The new line is inserted at the specified position.  This position is temporary.  If the user changes data view screens, or if the dataset is saved, the line is repositioned to its natural sort order location.  It's up to the user to make data changes to preserve the desired line positioning.
 
 
 ## Syntax
