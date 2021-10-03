@@ -33,6 +33,7 @@ var db1 = new Noodle(items, ["Seq","Category","Item","Count"]);
 // Create a new data view, Items by Category
 db1.InitializeView();
 db1.EnterHeader(2);
+db1.EnterColumnar(1);
 db1.EnterColumnar(3);
 db1.GenerateView();
 db1.OpenLine(1, 2);
