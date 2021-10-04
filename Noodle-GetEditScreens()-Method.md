@@ -1,4 +1,5 @@
->Returns an array of the currently existing edit screen objects.
+>Returns an array of the currently existing edit screen objects.  Primes a new array if the input parameter screens is undefined.
+>
 >If a data source has defined a [GetEditScreens](https://github.com/znarkd/Noodle/wiki/Noodle-GetEditScreens()-Override) function,
 >data view layouts are obtained from that function.
 >
@@ -15,8 +16,10 @@
 
 ## Syntax
 ```javascript
-GetEditScreens()
+GetEditScreens(screens)
 ```
 
 ## Parameter Values
-None
+| Parameter | Description |
+| :-------- | :---------- |
+| screens | Array of screen objects |
