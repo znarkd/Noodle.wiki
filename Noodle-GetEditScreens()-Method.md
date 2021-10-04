@@ -1,5 +1,5 @@
 >Returns an array of the currently existing edit screen objects.
->If a data source has defined an [GetEditScreens](https://github.com/znarkd/Noodle/wiki/Noodle-GetEditScreens()-Override) function,
+>If a data source has defined a [GetEditScreens](https://github.com/znarkd/Noodle/wiki/Noodle-GetEditScreens()-Override) function,
 >data view layouts are obtained from that function.
 >
 >Edit screen objects contain the following properties:
