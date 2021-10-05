@@ -26,7 +26,7 @@
 
 ## Syntax
 ```javascript
-ApplyPrune(inputs, operation, bfi, values, outputs)
+PruneBracket(inputs, operation, bfi, values, outputs)
 ```
 
 ## Parameter Values
