@@ -36,7 +36,7 @@ PruneBracket(inputs, operation, bfi, values, outputs)
 | operation | prune operation; "value", "range", "scan", "mask", "regex", or "compare" |
 | bfi | Index of the column to select from; or for the compare operation, the two columns to compare. |
 | values | Values to use in the selection process |
-| outputs | The output sets to retain; "match", "leftover", "greater_than", or "less_than" |
+| outputs | Key-value pairs of the output sets to retain; "match", "leftover", "greater_than", or "less_than" |
 
 
 ## Example
