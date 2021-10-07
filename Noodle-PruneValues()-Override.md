@@ -8,7 +8,7 @@
 >* bfi - Column index to select from; or for the compare operation, the two columns to compare.
 >* fx - Object key of the selection column
 >* values - Values to use in the selection process
->* first - Starting row on input.  Start of leftovers on output.
+>* first - Starting row on input.  Starting row of leftovers on output.
 >* match - Starting row of matches on output
 >* greaterthan - Starting row of greater than rows on output
 >* lessthan - Starting row of less than rows on output
