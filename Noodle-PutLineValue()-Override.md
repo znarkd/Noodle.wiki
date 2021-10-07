@@ -1,4 +1,4 @@
->Customize Noodle’s PutValue method by implementing this method in a data object.
+>Customize Noodle’s PutValue method by defining this function in a data object.
 
 ## Syntax
 ```javascript
