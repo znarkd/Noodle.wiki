@@ -2,7 +2,7 @@
 
 ## Syntax
 ```javascript
-stringify()
+stringify = function()
 ```
 
 ## Parameter Values
