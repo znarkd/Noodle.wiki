@@ -12,3 +12,11 @@ RemoveRows = function(firstLine, nextLine) { ... }
 | :-------- | :---------- |
 | firstLine | The first line (row) to remove  |
 | nextLine | Subsequent lines |
+
+## Example
+```javascript
+// Remove rows identified by the  list
+for (var line = firstLine; line > 0; line = nextLine[line - 1]) {
+  // code to remove row
+}
+```
