@@ -4,7 +4,7 @@
 
 ## Syntax
 ```javascript
-GetEditScreens()
+GetEditScreens = function()
 ```
 
 ## Parameter Values
