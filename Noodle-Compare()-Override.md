@@ -1,4 +1,4 @@
->Customize how Noodle sorts and groups rows by implementing this method in a data object.
+>Customize how Noodle sorts and groups rows by defining this function in a data object.
 
 ## Syntax
 ```javascript
