@@ -2,7 +2,7 @@
 
 ## Syntax
 ```javascript
-Compare(data, a, b, sortFields)
+Compare = function(data, a, b, sortFields)
 ```
 
 ## Parameter Values
