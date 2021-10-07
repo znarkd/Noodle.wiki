@@ -1,4 +1,4 @@
->Customize Noodle’s [stringify](https://github.com/znarkd/Noodle/wiki/Noodle-stringify()-Method) method by implementing this method in a data object.
+>Customize Noodle’s [stringify](https://github.com/znarkd/Noodle/wiki/Noodle-stringify()-Method) method by defining this function in a data object.
 
 ## Syntax
 ```javascript
