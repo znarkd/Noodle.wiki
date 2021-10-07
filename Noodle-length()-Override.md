@@ -1,4 +1,4 @@
->Customize Noodle’s [Nline](https://github.com/znarkd/Noodle/wiki/Noodle-Nline()-Method) method by implementing this method in a data object.
+>Customize Noodle’s [Nline](https://github.com/znarkd/Noodle/wiki/Noodle-Nline()-Method) method by defining this function in a data object.
 
 ## Syntax
 ```javascript
