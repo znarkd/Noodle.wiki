@@ -15,8 +15,8 @@ RemoveRows = function(firstLine, nextLine) { ... }
 
 ## Example
 ```javascript
-// Remove rows identified by the  list
+// Remove lines identified by the  list
 for (var line = firstLine; line > 0; line = nextLine[line - 1]) {
-  // code to remove row
+  // code to remove the line
 }
 ```
