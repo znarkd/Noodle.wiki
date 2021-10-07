@@ -3,7 +3,7 @@
 >Pages, lines and columns (fields) are numbered, starting with 1.  Use a line number of 0 to revise header field values.  Specify both page and line to revise columnar 
 values.  One or more rows may be revised.
 >
->Implement a [PutLineValue](https://github.com/znarkd/Noodle/wiki/Noodle-PutLineValue()-Override) method in the data source to customize PutValue.
+>Define a [PutLineValue](https://github.com/znarkd/Noodle/wiki/Noodle-PutLineValue()-Override) function in the data source to customize PutValue.
 
 ## Syntax
 ```javascript
