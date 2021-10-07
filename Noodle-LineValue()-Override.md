@@ -1,4 +1,4 @@
->Customize Noodle’s [GetValue](https://github.com/znarkd/Noodle/wiki/Noodle-GetValue()-Method) method by implementing this method in a data object.
+>Customize Noodle’s [GetValue](https://github.com/znarkd/Noodle/wiki/Noodle-GetValue()-Method) method by defining this function in a data object.
 
 ## Syntax
 ```javascript
