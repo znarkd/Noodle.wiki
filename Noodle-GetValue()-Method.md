@@ -2,7 +2,7 @@
 Pages, lines and columns (fields) are numbered, starting with 1.  Use a line number of 0 to obtain header field values.  Specify both page and line to return columnar 
 values.
 >
->Implement a [LineValue](https://github.com/znarkd/Noodle/wiki/Noodle-LineValue()-Override) method in the data source to customize GetValue.
+>Define a [LineValue](https://github.com/znarkd/Noodle/wiki/Noodle-LineValue()-Override) function in the data source to customize GetValue.
 
 ## Syntax
 ```javascript
