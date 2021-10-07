@@ -2,7 +2,7 @@
 
 ## Syntax
 ```javascript
-GetDataType(bfi)
+GetDataType = function(bfi)
 ```
 
 ## Parameter Values
