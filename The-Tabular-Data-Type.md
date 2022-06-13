@@ -40,7 +40,7 @@ Suppose that the Answer column is converted to tabular.  Our sample dataset woul
 >|_5_|True|
 >|_6_|Yes|
 
-<br>If one stores all the text columns as tabular, the dataset becomes a rectangular array of numbers.  The tabular data type allows one to reduce data redundancy while maintaining a denormalized dataset.  It makes the data easy to work with while still saving space.
+<br>If one stores all the text columns as tabular, the dataset becomes a rectangular array of numbers.  The tabular data type allows one to reduce data redundancy while maintaining a denormalized dataset.
 
 >|Seq|Letter|Answer|Item|Category|Color|
 >|--:|--:|--:|--:|--:|--:|
@@ -53,6 +53,9 @@ Suppose that the Answer column is converted to tabular.  Our sample dataset woul
 >|2345|3|6|4|1|1|
 >|2525|2|4|3|1|4|
 >|4567|1|5|6|1|5|
+
+<br>The application developer will typically perform the reference label lookups as needed for display to the user.  Since the dataset contains the index number of each reference label value, these data retrievals can be performed quickly.  The user is able to work with the data in its original, denormalized form making it easier to work with while still saving space.
+
 
 #### <br>Notes
 The tabular data type is a feature of the NoodleDatabase object, Noodle's preferred file format.
