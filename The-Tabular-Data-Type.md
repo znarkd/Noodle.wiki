@@ -54,13 +54,15 @@ Suppose that the Answer column is converted to tabular.  Our sample dataset woul
 >|2525|2|4|3|1|4|
 >|4567|1|5|6|1|5|
 
-<br>The application developer will typically perform the reference label lookups as needed for display to the user.  Since the dataset contains the index number of each reference label value, these data retrievals can be performed quickly.  The user is able to work with the data in its original, denormalized form making it easier to work with while still saving space.
+#### <br>Usage
+The application developer will typically perform the reference label lookups as needed for display to the user.  Since the dataset contains the element number of each reference label value, these data retrievals can be performed quickly.  The user is able to work with the data in its original, denormalized form making it easier to work with while still saving space.
 
+During editing, new table entries are appended, so these items sort last.  When saving the dataset, stale table entries are removed, the table is resorted, and new reference numbers are assigned to the dataset rows.
 
 #### <br>Notes
 The tabular data type is a feature of the NoodleDatabase object, Noodle's preferred file format.
 
 JavaScript uses double-precision (64-bit) floating point numbers.  For this reason, the NoodleDatabase object uses packed binary numbers when storing table reference numbers.  In the small example above, 1 byte suffices.  This allows for 255 table entries.  Two byte reference numbers allow for 65535 entries.
 
-During editing, new table entries are appended, so these items sort last.  When saving the dataset, stale table entries are removed, the table is resorted, and new reference numbers are assigned to the dataset rows.
+
 
