@@ -55,7 +55,7 @@ Suppose that the Answer column is converted to tabular.  Our sample dataset woul
 >|4567|1|5|6|1|5|
 
 #### <br>Usage
-The application developer will typically perform the reference label lookups as needed for display to the user.  Since the dataset contains the element number of each reference label value, these data retrievals can be performed quickly.  The user is able to work with the data in its original, denormalized form making it easier to work with while still saving space.
+The application developer will typically perform the reference label lookups as needed for display to the user.  Since the dataset contains the element number of each reference label value, these data retrievals can be performed quickly.  From the user's point of view, they are working with the data in its original, denormalized form.
 
 During editing, new table entries are appended, so these items sort last.  When saving the dataset, stale table entries are removed, the table is resorted, and new reference numbers are assigned to the dataset rows.
 
