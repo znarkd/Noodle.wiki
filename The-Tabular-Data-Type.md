@@ -59,6 +59,8 @@ The application developer will typically perform the reference label lookups as 
 
 During editing, new table entries are appended, so these items sort last.  When saving the dataset, stale table entries are removed, the table is resorted, and new reference numbers are assigned to the dataset rows.
 
+When sorting an unedited dataset, one can use the reference numbers for comparisons rather than examining the reference string values.
+
 #### <br>Notes
 The tabular data type is a feature of the NoodleDatabase object, Noodle's preferred file format.
 
