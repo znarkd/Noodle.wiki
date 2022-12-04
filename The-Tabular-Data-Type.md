@@ -66,7 +66,7 @@ When sorting an unedited dataset, one can use the reference numbers for comparis
 #### <br>Notes
 The tabular data type is a feature of the NoodleDatabase object, Noodle's preferred file format.
 
-JavaScript uses double-precision (64-bit) floating point numbers.  For this reason, the NoodleDatabase object uses packed binary numbers when storing table reference numbers (See the Roots functions [pacbin](https://github.com/znarkd/Noodle/wiki/Roots-pacbin()-Function) and [bunpac](https://github.com/znarkd/Noodle/wiki/Roots-bunpac()-Function)).  In the small example above, 1 byte suffices.  This allows for 255 table entries.  Two byte reference numbers allow for 65535 entries.
+JavaScript uses double-precision (64-bit) floating point numbers.  For this reason, the NoodleDatabase object uses packed binary numbers when storing table reference numbers (see the Roots functions [pacbin](https://github.com/znarkd/Noodle/wiki/Roots-pacbin()-Function) and [bunpac](https://github.com/znarkd/Noodle/wiki/Roots-bunpac()-Function)).  In the small example above, 1 byte suffices.  This allows for 255 table entries.  Two byte reference numbers allow for 65535 entries.
 
 
 
