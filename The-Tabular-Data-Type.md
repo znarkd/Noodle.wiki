@@ -57,7 +57,7 @@ A blank dataset value has a reference number of zero.  Blank values are never st
 >|4567|1|5|6|1|5|
 
 #### <br>Usage
-The application developer will typically perform the string table lookups as needed for display to the user.  Since the dataset contains the element number of each string table value, these data retrievals can be performed quickly.  From the user's point of view, they are working with the data in its original, denormalized form.
+The application developer will typically perform the string table lookups as needed for display to the user.  Since the dataset cell contains the element number of its string table value, these data retrievals can be performed quickly.  From the user's point of view, they are working with the data in its original, denormalized form.
 
 During editing, new string table entries are appended, so these items sort last.  When saving the dataset, stale string table entries are removed, the string table is resorted, and new reference numbers are assigned to the dataset rows.
 
