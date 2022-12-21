@@ -105,7 +105,7 @@ Note that when new input strings are added to the string table, these items will
     return aval - bval;
 ```
 
-#### <br>Notes
+### <br>Notes
 The tabular data type is a feature of the NoodleDatabase object, Noodle's preferred file format.
 
 JavaScript uses double-precision (64-bit) floating point numbers.  For this reason, the NoodleDatabase object uses packed binary numbers when storing table reference numbers (see the Roots functions [pacbin](https://github.com/znarkd/Noodle/wiki/Roots-pacbin()-Function) and [bunpac](https://github.com/znarkd/Noodle/wiki/Roots-bunpac()-Function)).  In the small example above, 1 byte suffices.  This allows for 255 table entries.  Two byte reference numbers allow for 65535 entries.
