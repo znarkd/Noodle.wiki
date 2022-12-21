@@ -56,12 +56,52 @@ A blank dataset value has a reference number of zero.  Blank values are never st
 >|2525|2|4|3|1|4|
 >|4567|1|5|6|1|5|
 
-#### <br>Usage
+### <br>Usage
 The application developer will typically perform the string table lookups as needed for display to the user.  Since the dataset cell contains the element number of its string table value, the data retrieval can be performed quickly.  From the user's point of view, they are working with the data in its original, denormalized form.
 
-During editing, new string table entries are appended, so these items sort last.  When saving the dataset, stale string table entries are removed, the string table is resorted, and new reference numbers are assigned to the dataset rows.
+```javascript
 
-When sorting an unedited dataset, one can use the reference numbers for comparisons rather than examining the string table values.
+    // Get the reference number from the dataset
+    num = ds[row][col];
+
+    // Blank values have a reference number of zero 
+    if (num === 0)
+        return "";
+
+    // Get the string
+    return table[num-1];
+```
+
+<br>During editing, look for the user's input value in the table.  If the input isn't found, append a new value to the string table.  Save the resulting reference number to the dataset.
+
+```javascript
+
+    // Remove trailing blanks
+    str = val.replace(/\s+$/,'');
+
+    if (str.length > 0) {
+
+        // Find the input value in the table
+        index = table.indexOf(str) + 1;
+
+        // Not found: append a new value to the table
+        if (index === 0)
+            index = table.push(str);
+    }
+
+    // Save the index value to the dataset
+    ds[row][col] = index;
+```
+
+Note that when new strings are added to the string table, these items will sort last.  When saving the dataset, stale string table entries are removed, the string table is resorted, and new reference numbers are assigned to the dataset rows.
+
+<br>When sorting an unedited dataset, one can use the reference numbers for comparisons rather than examining the string table values.
+
+```javascript
+    aval = ds[arow][col];
+    bval = ds[brow][col];
+    return aval - bval;
+```
 
 #### <br>Notes
 The tabular data type is a feature of the NoodleDatabase object, Noodle's preferred file format.
