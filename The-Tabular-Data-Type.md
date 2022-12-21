@@ -75,10 +75,12 @@ The application developer will typically perform the string table lookups as nee
 <br>During editing, look for the user's input value in the table.  If the input isn't found, append a new value to the string table.  Save the resulting reference number to the dataset.
 
 ```javascript
+    index = 0;
 
     // Remove trailing blanks
     str = val.replace(/\s+$/,'');
 
+    // Non-blank
     if (str.length > 0) {
 
         // Find the input value in the table
@@ -93,7 +95,7 @@ The application developer will typically perform the string table lookups as nee
     ds[row][col] = index;
 ```
 
-Note that when new strings are added to the string table, these items will sort last.  When saving the dataset, stale string table entries are removed, the string table is resorted, and new reference numbers are assigned to the dataset rows.
+Note that when new input strings are added to the string table, these items will sort last.  When saving the dataset, stale string table entries are removed, the string table is re-sorted, and new reference numbers are assigned to the dataset rows.
 
 <br>When sorting an unedited dataset, one can use the reference numbers for comparisons rather than examining the string table values.
 
