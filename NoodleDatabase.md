@@ -53,4 +53,5 @@
 | :----- | :---------- |
 | [AddField()](https://github.com/znarkd/Noodle/wiki/Noodle-ApplyPrune()-Method) | Add a field (column) to the database |
 | [DisplayErrorMessages()](https://github.com/znarkd/Noodle/wiki/Noodle-BFI()-Method) | Turn error alerts on or off |
-| [GetBaseName()](https://github.com/znarkd/Noodle/wiki/Noodle-CopyLine()-Method) | Returns the database name |
+| GetBaseName() | Returns the database name |
+| stringify() | Convert the database into a text format for data exchange or saving
