@@ -6,3 +6,8 @@
 
 
 ## NoodleDatabase Methods
+| Method | Description |
+| :----- | :---------- |
+| [ApplyPrune()](https://github.com/znarkd/Noodle/wiki/Noodle-ApplyPrune()-Method) | Filter the dataset for specified prune sets |
+| [BFI()](https://github.com/znarkd/Noodle/wiki/Noodle-BFI()-Method) | Returns field index |
+| [CopyLine()](https://github.com/znarkd/Noodle/wiki/Noodle-CopyLine()-Method) | Copy a line within the columnar portion of a data view page |
