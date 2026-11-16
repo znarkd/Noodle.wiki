@@ -37,7 +37,7 @@
 | :----- | :---------- |
 | **item** | Array of table values |
 
-### screen object
+### screen layout object
 | Member | Description |
 | :----- | :---------- |
 | **name** | The screen name |
