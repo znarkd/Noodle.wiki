@@ -51,8 +51,9 @@
 | :----- | :---------- |
 | **field** | A database field name  |
 | **width** | Display width in pixels (optional) |
-| **number** | The field is a number (optional)  |
+| **number** | The field value is a number (optional)  |
 | **summary** | Sum field values (optional) |
+| **date** | The field value is a date (optional) |
 
 ***
 
