@@ -21,6 +21,13 @@
 | **name** | Field name |
 | **width** | Specifies the column width used when editing the field |
 
+### base object
+| Member | Description |
+| :----- | :---------- |
+| **cpl** | Specifies the number of bytes for each database row |
+| **nline** | The number of rows in the database |
+| **block** | The database which is stored in Base64 format |
+
 ## NoodleDatabase Methods
 | Method | Description |
 | :----- | :---------- |
