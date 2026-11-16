@@ -9,9 +9,9 @@
 | Member | Description |
 | :----- | :---------- |
 | **name** | The database name |
-| **field** | An array of database fields (columns) |
-| **base** | Database attributes |
-| **screen** | An array of screen layouts |
+| **field** | An array of database field objects |
+| **base** | Database object |
+| **screen** | An array of screen layout objects |
 
 
 ## NoodleDatabase Methods
