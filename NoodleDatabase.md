@@ -46,7 +46,7 @@
 | Member | Description |
 | :----- | :---------- |
 | **field** | A database field name  |
-
+| **width** | Display width in pixels  |
 
 ## NoodleDatabase Methods
 | Method | Description |
