@@ -21,9 +21,10 @@
 | Member | Description |
 | :----- | :---------- |
 | **cpl** | Specifies the number of bytes allocated to the field |
-| **type** | The field's data type |
+| **type** | The field's [data type]() |
 | **name** | Field name |
 | **width** | Specifies the column width used when editing the field |
+| **decimals** | Required for R-Type fields. Specifies the number of decimal places to display |
 
 ### base object
 | Member | Description |
