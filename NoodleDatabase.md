@@ -15,6 +15,8 @@
 | **table** | Stores [tabular](https://github.com/znarkd/Noodle/wiki/The-Tabular-Data-Type) data objects |
 | **screen** | An array of screen layout objects |
 
+***
+
 ### field object
 | Member | Description |
 | :----- | :---------- |
@@ -47,6 +49,8 @@
 | :----- | :---------- |
 | **field** | A database field name  |
 | **width** | Display width in pixels  |
+
+***
 
 ## NoodleDatabase Methods
 | Method | Description |
