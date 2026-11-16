@@ -17,7 +17,7 @@
 | Member | Description |
 | :----- | :---------- |
 | **cpl** | Specifies the number of bytes allocated to the field |
-| **type** | The fields data type |
+| **type** | The field's data type |
 | **name** | Field name |
 | **width** | Specifies the column width used when editing the field |
 
@@ -27,6 +27,7 @@
 | **cpl** | Specifies the number of bytes for each database row |
 | **nline** | The number of rows in the database |
 | **block** | The database which is stored in Base64 format |
+| **table** | Stores [tabular](https://github.com/znarkd/Noodle/wiki/The-Tabular-Data-Type) data |
 
 ## NoodleDatabase Methods
 | Method | Description |
