@@ -13,6 +13,13 @@
 | **base** | Database object |
 | **screen** | An array of screen layout objects |
 
+### field object
+| Member | Description |
+| :----- | :---------- |
+| **cpl** | Specifies the number of bytes allocated to the field |
+| **type** | The fields data type |
+| **name** | Field name |
+| **width** | Specifies the column width used when editing the field |
 
 ## NoodleDatabase Methods
 | Method | Description |
