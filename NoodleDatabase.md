@@ -16,6 +16,6 @@
 ## NoodleDatabase Methods
 | Method | Description |
 | :----- | :---------- |
-| [AddField(field)](https://github.com/znarkd/Noodle/wiki/Noodle-ApplyPrune()-Method) | Add a field (column) to the database |
-| [BFI()](https://github.com/znarkd/Noodle/wiki/Noodle-BFI()-Method) | Returns field index |
-| [CopyLine()](https://github.com/znarkd/Noodle/wiki/Noodle-CopyLine()-Method) | Copy a line within the columnar portion of a data view page |
+| [AddField()](https://github.com/znarkd/Noodle/wiki/Noodle-ApplyPrune()-Method) | Add a field (column) to the database |
+| [DisplayErrorMessages()](https://github.com/znarkd/Noodle/wiki/Noodle-BFI()-Method) | Turn error alerts on or off |
+| [GetBaseName()](https://github.com/znarkd/Noodle/wiki/Noodle-CopyLine()-Method) | Returns the database name |
