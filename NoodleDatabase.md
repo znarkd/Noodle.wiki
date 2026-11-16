@@ -48,7 +48,7 @@
 | Member | Description |
 | :----- | :---------- |
 | **field** | A database field name  |
-| **width** | Display width in pixels  |
+| **width** | Display width in pixels (optional) |
 
 ***
 
