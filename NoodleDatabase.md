@@ -1,4 +1,4 @@
->Noodle's preferred database format.
+>Noodle's preferred database format that is stored as a JSON file.
 
 **A sample NoodleDatabase file**
 
