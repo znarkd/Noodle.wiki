@@ -11,6 +11,7 @@
 | **name** | The database name |
 | **field** | An array of database fields (columns) |
 | **base** | Database attributes |
+| **screen** | An array of screen layouts |
 
 
 ## NoodleDatabase Methods
