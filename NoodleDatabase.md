@@ -39,8 +39,14 @@
 | Member | Description |
 | :----- | :---------- |
 | **name** | The screen name |
-| **header** | An array of fields |
-| **columns** | An array of fields |
+| **header** | An array of screen fields |
+| **columns** | An array of screen fields |
+
+### screen field object
+| Member | Description |
+| :----- | :---------- |
+| **field** | A database field name  |
+
 
 ## NoodleDatabase Methods
 | Method | Description |
