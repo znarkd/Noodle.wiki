@@ -24,6 +24,7 @@
 | **type** | The field's [data type]() |
 | **name** | Field name |
 | **width** | Specifies the column width used when editing the field |
+| **tindex** | Required for T-Type fields. Specifies table number |
 | **decimals** | Required for R-Type fields. Specifies the number of decimal places to display |
 
 ### base object
