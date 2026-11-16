@@ -12,7 +12,7 @@
 | **name** | The database name |
 | **field** | An array of database field objects |
 | **base** | Database object |
-| **table** | Stores [tabular](https://github.com/znarkd/Noodle/wiki/The-Tabular-Data-Type) data |
+| **table** | Stores [tabular](https://github.com/znarkd/Noodle/wiki/The-Tabular-Data-Type) data objects |
 | **screen** | An array of screen layout objects |
 
 ### field object
@@ -29,6 +29,18 @@
 | **cpl** | Specifies the number of bytes for each database row |
 | **nline** | The number of rows in the database |
 | **block** | The database which is stored in Base64 format |
+
+### tabular data object
+| Member | Description |
+| :----- | :---------- |
+| **item** | Array of table values |
+
+### screen object
+| Member | Description |
+| :----- | :---------- |
+| **name** | The screen name |
+| **header** | An array of fields |
+| **columns** | An array of fields |
 
 ## NoodleDatabase Methods
 | Method | Description |
