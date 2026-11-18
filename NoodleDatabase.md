@@ -63,6 +63,19 @@
 | Method | Description |
 | :----- | :---------- |
 | [AddField()](https://github.com/znarkd/Noodle/wiki/Noodle-ApplyPrune()-Method) | Add a field (column) to the database |
+| Compare() | Compare field values |
+| createDefaultScreen() | Create a default screen if none exist |
+| createField() | Create a field object |
 | [DisplayErrorMessages()](https://github.com/znarkd/Noodle/wiki/Noodle-BFI()-Method) | Turn error alerts on or off |
 | GetBaseName() | Returns the database name |
+| GetFieldLabels() | Return field names in an array |
+| GetDataType() | Return a field type |
+| GetEditScreens() | Get the database's edit screens |
+| length() | Return the number of rows (lines) in the database |
+| LineValue() | Get a field value from the database |
+| PruneValues() | Create a prune set |
+| push() | Add a new line (row) to the database |
+| PutLineValue() | Save a value to the database |
+| RemoveRows() | Delete rows from the database |
+| SetBaseName() | Rename the database |
 | stringify() | Convert the database into a text format for data exchange or saving
