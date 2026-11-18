@@ -1,4 +1,4 @@
-> Adds a new field (column) to the dataset.
+> Adds a new field (column) to the database
 
 
 ## Syntax
