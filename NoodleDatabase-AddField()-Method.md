@@ -1,5 +1,3 @@
->Create a new line within the columnar portion of a data view page.
->
 > Adds a new field (column) to the dataset.
 
 
