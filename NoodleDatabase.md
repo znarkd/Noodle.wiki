@@ -62,11 +62,11 @@
 ## NoodleDatabase Methods
 | Method | Description |
 | :----- | :---------- |
-| [AddField()](https://github.com/znarkd/Noodle/wiki/Noodle-ApplyPrune()-Method) | Add a field (column) to the database |
+| [AddField()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-AddField()-Method) | Add a field (column) to the database |
 | Compare() | Compare field values |
 | createDefaultScreen() | Create a default screen if none exist |
 | createField() | Create a field object |
-| [DisplayErrorMessages()](https://github.com/znarkd/Noodle/wiki/Noodle-BFI()-Method) | Turn error alerts on or off |
+| DisplayErrorMessages() | Turn error alerts on or off |
 | GetBaseName() | Returns the database name |
 | GetFieldLabels() | Return field names in an array |
 | GetDataType() | Return a field type |
