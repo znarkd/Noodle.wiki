@@ -13,7 +13,7 @@ AddField(newField)
 
 ## Example
 ```javascript
-    ndl = new NoodleDatabase();
-    let field = ndl.createField("1","T1","Category","12");
-    ndl.AddField(field);
+ndl = new NoodleDatabase();
+let field = ndl.createField("1","T1","Category","12");
+ndl.AddField(field);
 ```
