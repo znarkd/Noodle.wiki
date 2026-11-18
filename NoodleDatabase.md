@@ -9,53 +9,53 @@
 ## NoodleDatabase Members
 | Member | Description |
 | :----- | :---------- |
-| **name** | The database name |
-| **field** | An array of database field objects |
-| **base** | Database object |
-| **table** | Stores [tabular](https://github.com/znarkd/Noodle/wiki/The-Tabular-Data-Type) data objects |
-| **screen** | An array of screen layout objects |
+| name | The database name |
+| field | An array of database field objects |
+| base | Database object |
+| table | Stores [tabular](https://github.com/znarkd/Noodle/wiki/The-Tabular-Data-Type) data objects |
+| screen | An array of screen layout objects |
 
 ***
 
 ### field object
 | Member | Description |
 | :----- | :---------- |
-| **cpl** | Specifies the number of bytes allocated to the field |
-| **type** | The field's [data type]() |
-| **name** | Field name |
-| **width** | Specifies the column width used when editing the field |
-| **tindex** | Required for T-Type fields. Specifies table number |
-| **decimals** | Required for R-Type fields. Specifies the number of decimal places to display |
+| cpl | Specifies the number of bytes allocated to the field |
+| type | The field's [data type]() |
+| name | Field name |
+| width | Specifies the column width used when editing the field |
+| tindex | Required for T-Type fields. Specifies table number |
+| decimals | Required for R-Type fields. Specifies the number of decimal places to display |
 
 ### base object
 | Member | Description |
 | :----- | :---------- |
-| **cpl** | Specifies the number of bytes for each database row |
-| **nline** | The number of rows in the database |
-| **block** | The database which is stored in Base64 format |
+| cpl | Specifies the number of bytes for each database row |
+| nline | The number of rows in the database |
+| block | The database which is stored in Base64 format |
 
 ### tabular data object
 | Member | Description |
 | :----- | :---------- |
-| **item** | Array of table values |
+| item | Array of table values |
 
 ### screen layout object
 | Member | Description |
 | :----- | :---------- |
-| **name** | The screen name |
-| **header** | An array of screen fields |
-| **columns** | An array of screen fields |
+| name | The screen name |
+| header | An array of screen fields |
+| columns | An array of screen fields |
 
 ### screen field object
 | Member | Description |
 | :----- | :---------- |
-| **field** | A database field name  |
-| **width** | Display width in pixels (optional) |
-| **number** | The field value is a number (optional)  |
-| **summary** | Sum field values (optional) |
-| **date** | The field value is a date (optional) |
-| **protected** | The field value may not be revised (optional) |
-| **hyperlink** | The field value is a hyperlink (optional) |
+| field | A database field name  |
+| width | Display width in pixels (optional) |
+| number | The field value is a number (optional)  |
+| summary | Sum field values (optional) |
+| date | The field value is a date (optional) |
+| protected | The field value may not be revised (optional) |
+| hyperlink | The field value is a hyperlink (optional) |
 
 ***
 
