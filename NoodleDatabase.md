@@ -78,4 +78,4 @@
 | PutLineValue() | Save a value to the database |
 | RemoveRows() | Delete rows from the database |
 | SetBaseName() | Rename the database |
-| stringify() | Convert the database into a text format for data exchange or saving
+| [stringify()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-stringify()-Method) | Convert the database into a text format for data exchange or saving
