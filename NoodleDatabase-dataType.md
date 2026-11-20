@@ -3,7 +3,7 @@
 | :----- | :---------- |
 | **B** - Binary Integer | Whole numbers such as 1, 58, -25, or 3000 |
 | **R** - Real Number | Floating-point values such as 1.245, -3.0, or 10.5 |
-| **D** - Date | Date values such as 7/22/93 or July 22, 1993 |
+| **D** - Date | Date values such as 5/19/99 or May 19, 1999 |
 | **M** - Date and Time | Date and Time in milliseconds |
 | **Z** - Zero-Filled Integer | Fixed-width numbers such as 0123, 0001, or 5432 |
 | **T** - Tabular | Text or character string data |
