@@ -21,7 +21,7 @@
 | Member | Description |
 | :----- | :---------- |
 | cpl | Specifies the number of bytes allocated to the field |
-| type | The field's [data type]() |
+| type | The field's [data type](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-dataType) |
 | name | Field name |
 | width | Specifies the column width used when editing the field |
 | tindex | Required for T-Type fields. Specifies table number |
