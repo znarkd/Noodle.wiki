@@ -55,7 +55,6 @@
 | summary | Sum field values (optional) |
 | date | The field value is a date (optional) |
 | protected | The field value may not be revised (optional) |
-| hyperlink | The field value is a hyperlink (optional) |
 
 ***
 
