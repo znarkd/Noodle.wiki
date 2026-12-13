@@ -62,7 +62,6 @@
 | Method | Description |
 | :----- | :---------- |
 | [AddField()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-AddField()-Method) | Add a field (column) to the database |
-| [Compare()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-Compare()-Method) | Compare field values |
 | [createDefaultScreen()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-createDefaultScreen()-Method) | Create a default screen if none exist |
 | [createField()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-createField()-Method) | Create a field object |
 | [DisplayErrorMessages()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-DisplayErrorMessages()-Method) | Turn error alerts on or off |
