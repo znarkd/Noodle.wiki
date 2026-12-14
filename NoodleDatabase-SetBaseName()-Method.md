@@ -14,4 +14,5 @@ SetBaseName(name)
 ```javascript
 ndl = new NoodleDatabase();
 ndl.SetBaseName("sample");
+let basename = ndl.GetBaseName();  // basename = "sample"
 ```
