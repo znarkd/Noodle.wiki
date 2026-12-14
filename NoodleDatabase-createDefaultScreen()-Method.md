@@ -1,0 +1,1 @@
+Create a default screen if none exist
