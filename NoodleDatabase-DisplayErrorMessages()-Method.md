@@ -12,5 +12,5 @@ DisplayErrorMessages(isEnabled)
 
 ## Example
 ```javascript
-ndl.DisplayErrorMessages(true);
+db.DisplayErrorMessages(true);
 ```
