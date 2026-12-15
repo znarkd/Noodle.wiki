@@ -68,7 +68,7 @@
 | [GetBaseName()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-GetBaseName()-Method) | Returns the database name |
 | [GetFieldLabels()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-GetFieldLabels()-Method) | Return field names in an array |
 | [GetDataType()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-GetDataType()-Method) | Return a field type |
-| [GetEditScreens()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-AddField()-Method) | Get the database's edit screens |
+| [GetEditScreens()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-GetEditScreens()-Method) | Get the database's edit screens |
 | [length()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-length()-Method) | Return the number of rows (lines) in the database |
 | [LineValue()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-LineValue()-Method) | Get a field value from the database |
 | [PruneValues()](https://github.com/znarkd/Noodle/wiki/NoodleDatabase-PruneValues()-Method) | Create a prune set |
