@@ -30,6 +30,6 @@ Suppose we are working with a database with the following data:
   | 8 | Mineral | Ruby |
 
 ```javascript
-let s = db.LineValue(6,e);  // s = "Dog"
+let s = db.LineValue(6,3);  // s = "Dog"
 let n = db.LineValue(1,1);  // n = "9"
 ```
