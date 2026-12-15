@@ -10,5 +10,5 @@ None
 
 ## Example
 ```javascript
-ndl.createDefaultScreen();
+db.createDefaultScreen();
 ```
