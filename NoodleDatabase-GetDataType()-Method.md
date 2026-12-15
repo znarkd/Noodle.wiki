@@ -14,7 +14,7 @@ GetDataType(bfi)
 ## Example
 ```javascript
 db = new NoodleDatabase();
-let field = db.createField("1","T1","Category","12");
+let field = db.createField("2","T1","Category","12");
 db.AddField(field);
 
 let type = db.GetDataType(1); // type = 'T'
