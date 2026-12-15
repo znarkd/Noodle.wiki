@@ -10,7 +10,7 @@ None
 
 ## Example
 ```javascript
-ndl = new NoodleDatabase();
-ndl.SetBaseName("sample");
-let basename = ndl.GetBaseName();  // basename = "sample"
+db = new NoodleDatabase();
+db.SetBaseName("sample");
+let basename = db.GetBaseName();  // basename = "sample"
 ```
