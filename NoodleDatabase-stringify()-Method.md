@@ -10,7 +10,7 @@ None
 
 ## Example
 ```javascript
-var output = ndl.stringify();
+var output = db.stringify();
 ```
 #### Sample output string
 `
