@@ -15,7 +15,7 @@ createField(cpl, dataType, fieldName, displayWidth)
 
 ## Example
 ```javascript
-ndl = new NoodleDatabase();
-let field = ndl.createField("2","B","Amount","5");
-ndl.AddField(field);
+db = new NoodleDatabase();
+let field = db.createField("2","B","Amount","5");
+db.AddField(field);
 ```
