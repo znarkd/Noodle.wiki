@@ -10,5 +10,5 @@ None
 
 ## Example
 ```javascript
-let screens = ndl.GetEditScreens();
+let screens = db.GetEditScreens();
 ```
