@@ -17,17 +17,17 @@ GetValue(line, bfi)
 
 Suppose we are working with a database with the following data:
 
-| Number | Category | Item |
-| :-------- | :---------- | :------------ |
-  | 9 | Mineral | Quartz |
-  | 1 | Vegetable | Tree |
-  | 5 | Vegetable | Grass |
-  | 2 | Animal | Bird |
-  | 6 | Animal | Cat |
-  | 7 | Animal | Dog |
-  | 3 | Mineral | Diamond |
-  | 4 | Vegetable | Flower |
-  | 8 | Mineral | Ruby |
+| _element_ | Number | Category | Item |
+| ---- | :-------- | :---------- | :------------ |
+| 1 | 9 | Mineral | Quartz |
+| 2 | 1 | Vegetable | Tree |
+| 3 | 5 | Vegetable | Grass |
+| 4 | 2 | Animal | Bird |
+| 5 | 6 | Animal | Cat |
+| 6 | 7 | Animal | Dog |
+| 7 | 3 | Mineral | Diamond |
+| 8 | 4 | Vegetable | Flower |
+| 9 | 8 | Mineral | Ruby |
 
 ```javascript
 let s = db.LineValue(6,3);  // s = "Dog"
